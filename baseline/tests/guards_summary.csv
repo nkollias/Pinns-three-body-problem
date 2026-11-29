@@ -1,0 +1,40 @@
+label,kept_family,kept_pct,kept_source,accepted_without_rules,seconds,free_pct,free_solver_pct,free_family,free_id,free_T_star,free_T_guess,protocol_reason_at_that_T_guess,nearer_without_rules,new_within_10pct
+GU:7,Broucke,21.609,shooting,51,78.3,20.542,88.023,other,unmatched,12.3814,3.44,collision,1,0
+GU:15,Broucke,12.205,shooting,45,125.2,11.977,22.338,other,unmatched,16.9764,3.36,collision,1,0
+GU:3,Broucke,10.152,shooting,47,163.2,10.152,11.773,Broucke,A5,11.8172,2.86,accepted,0,0
+GU:17,Lagrange,24.235,closed form,9,163.5,16.242,31.67,other,unmatched,14.729,3.48,collision,1,0
+GU:20,Broucke,10.969,shooting,26,141.4,10.969,26.641,Broucke,A6,9.6512,2.58,accepted,0,0
+GU:30,Lagrange,10.66,closed form,49,30.2,10.66,40.741,Lagrange,Lagrange,6.6643,3.06,accepted,0,0
+GU:29,not closed,,,9,227.2,11.3,16.884,Broucke,A7,7.3274,1.86,collision,1,0
+GU:51,Broucke,16.792,shooting,11,216.5,16.792,17.568,Broucke,A7,7.3274,1.4,accepted,0,0
+GU:100,other,10.911,shooting,19,74.5,10.911,21.734,other,unmatched,9.9178,2.22,accepted,0,0
+GU:23,other,17.181,shooting,44,91.1,17.181,40.171,other,unmatched,9.6859,2.92,accepted,0,0
+GU:99,Euler,43.104,closed form,26,241.4,22.734,46.988,other,unmatched,11.8377,2.6,collision,1,0
+GU:70,Broucke,11.199,shooting,42,94.0,10.003,14.337,other,unmatched,14.6524,3.1,collision,1,0
+GU:27,Broucke,12.804,shooting,13,178.8,12.804,17.277,Broucke,A7,7.3274,1.44,T_low,0,0
+GU:32,not closed,,,1,113.0,9.06,12.024,Broucke,A7,7.3274,1.22,T_low,1,1
+GN:16,Lagrange,27.728,closed form,26,83.3,9.802,33.593,other,unmatched,13.9113,3.16,collision,1,1
+GN:14,Broucke,11.808,shooting,9,117.2,11.808,15.845,Broucke,A7,7.3274,1.26,accepted,0,0
+GN:19,Broucke,18.052,shooting,52,161.9,14.769,74.14,other,unmatched,12.3814,3.3,collision,1,0
+GN:27,Broucke,10.373,shooting,36,310.4,9.438,36.237,other,unmatched,14.6522,3.0,collision,1,1
+GN:28,not closed,,,3,268.9,15.087,88.085,other,unmatched,7.3116,1.34,collision,1,0
+GN:33,Broucke,12.922,shooting,13,75.1,12.922,17.141,Broucke,A7,7.3274,1.42,collision,0,0
+GN:54,Broucke,16.232,shooting,9,95.3,16.232,44.286,Broucke,A7,7.3274,1.6,accepted,0,0
+GN:36,Broucke,16.62,shooting,54,188.8,12.631,67.642,other,unmatched,12.3814,3.32,collision,1,0
+GN:60,Broucke,10.848,shooting,41,88.0,10.848,18.388,Broucke,A7,7.3274,1.58,T_low,0,0
+GN:77,Lagrange,15.2,closed form,13,234.1,15.201,15.269,Lagrange,Lagrange,6.6643,1.28,collision,0,0
+GN:29,not closed,,,4,366.9,9.577,125.912,Broucke,A7,7.3274,1.34,collision,1,1
+GN:80,Broucke,22.848,shooting,16,148.6,22.848,31.474,Broucke,A7,7.3274,2.06,T_low,0,0
+GN:66,Broucke,14.949,shooting,9,429.1,10.404,50.057,Broucke,A7,7.3274,3.0,collision,1,0
+GN:44,Euler,34.674,closed form,7,311.1,19.547,30.122,other,SN.6,7.3105,1.78,T_low,1,0
+GN:40,not closed,,,2,278.8,27.116,112.83,Broucke,A1,4.9598,1.76,collision,1,0
+GN:62,not closed,,,2,286.0,27.46,97.504,Broucke,A1,4.9598,1.26,collision,1,0
+GN:47,not closed,,,2,638.6,14.288,70.193,figure-eight,V.1.B,9.2377,2.92,collision,1,0
+GN:93,not closed,,,2,466.3,12.467,38.553,other,unmatched,17.8674,3.46,collision,1,0
+GN:78,not closed,,,5,141.6,27.389,85.99,Broucke,A1,4.9598,2.86,collision,1,0
+BHH:2,not closed,,,6,71.8,42.125,52.835,figure-eight,V.1.B,9.2377,3.1,collision,1,0
+BHH:33,Lagrange,12.573,closed form,30,110.6,8.639,31.058,other,unmatched,9.3518,2.22,collision,1,1
+BHH:45,other,14.933,shooting,52,55.4,14.933,15.744,other,unmatched,14.6522,3.5,accepted,0,0
+BHH:88,Lagrange,17.734,closed form,62,51.9,10.419,14.653,Broucke,R1,9.2673,2.7,collision,1,0
+BHH:99,Euler,30.552,closed form,2,224.2,21.587,86.667,other,unmatched,7.3116,1.4,T_low,1,0
+BHH:100,not closed,,,9,325.2,21.872,180.914,other,unmatched,9.6859,3.22,collision,1,0

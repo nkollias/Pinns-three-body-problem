@@ -1,0 +1,225 @@
+====================================================================================================
+1. Section 4.1: Table 2 of the submission against the two notebooks of 05-Orbit_discovery_metrics
+====================================================================================================
+GU: 05-Orbit_discovery_metrics/1 Glorot_Uniform/git_Glorot_uniform_from_Lagrange_to_Euler.ipynb
+      total  submission 2.19e-01   notebook 2.19e-01   same
+      data   submission 2.14e-01   notebook 2.14e-01   same
+      pde    submission 4.50e-03   notebook 4.50e-03   same
+      col    submission 1.16e-04   notebook 1.16e-04   same
+      d12    submission 0.345   notebook 0.3447225   same
+      d13    submission 0.678   notebook 0.6782876   same
+      d23    submission 0.334   notebook 0.333681   same
+   [ok] GU: all 7 numerical entries of Table 2 are the printed results of the notebook
+      settings in the notebook:
+          seed=66              #Euler orbits seeds= 5(counter example) ,  8  , 12(counter example) , 18   ,26(counter example), 28,37,43,46,48(counter example)
+          scale =2
+          endTime = 4 / scale**3
+          activation = "tanh"
+          initializer =tf.keras.initializers.GlorotUniform(seed=Init_net_seed)
+          iterations =40000
+          learning_rate = 1e-3
+          loss_weights=[1]*6+[1]*6
+          optimizer=tf.keras.optimizers.AdamW(learning_rate=0.001,weight_decay=0.004)
+          eps = 1e-9
+          num_obs = 30
+          noise_level = 0.2
+          b = np.array([-0.2, 0.2, 0, 0, 0.2, -0.2])   # example separation
+          eps=0.0):
+      panel of Figure 1 in the submission 703x547 px, figure stored in the notebook 702x547 px: not the same image
+   [ok] GU: the panel of Figure 1 of the submission is NOT the figure stored in this notebook (another execution)
+GN: 05-Orbit_discovery_metrics/2 Glorot_Normal/git_Glorot_Normal_from_Lagrange_to_Lagrange.ipynb
+      total  submission 1.25e-01   notebook 1.25e-01   same
+      data   submission 1.22e-01   notebook 1.22e-01   same
+      pde    submission 3.54e-03   notebook 3.54e-03   same
+      eq     submission 1.03e-02   notebook 1.03e-02   same
+      d12    submission 0.498   notebook 0.4979632   same
+      d13    submission 0.491   notebook 0.4913873   same
+      d23    submission 0.5   notebook 0.5001826   same
+   [ok] GN: all 7 numerical entries of Table 2 are the printed results of the notebook
+      settings in the notebook:
+          seed=66
+          scale =2
+          endTime = 4 / scale**3
+          activation = "tanh"
+          initializer =tf.keras.initializers.GlorotNormal(seed=Init_net_seed)
+          iterations =40000
+          learning_rate = 1e-3
+          loss_weights=[1]*6+[1]*6
+          optimizer=tf.keras.optimizers.AdamW(learning_rate=0.001,weight_decay=0.004)
+          eps = 1e-9
+          num_obs = 30
+          noise_level = 0.2
+          b = np.array([-0.2, 0.2, 0, 0, 0.2, -0.2])   # example separation
+          eps=0.0):
+      panel of Figure 1 in the submission against the figure stored in the notebook: mean |pixel difference| 14.55 (0 = same image)
+   [ok] GN: the panel of Figure 1 of the submission is NOT the figure stored in this notebook (another execution)
+
+====================================================================================================
+2. Trainable C (Section 3.3, supplement): value at the end of the run
+====================================================================================================
+    seed=137
+    scale = 2
+    C = dde.Variable(3,dtype="float64")
+    activation = "tanh"
+    initializer = "Glorot uniform" #"Glorot uniform" #"He normal" #
+    iterations =150000
+    learning_rate = 1e-4
+    loss_weights=[0.1]*6+[10]*6
+    printed: final value of trainable variable C = 16.892432950369663;  C^4 = 8.143e+04;  train loss 4.47e-03 (the supplement reports 4.47e-03)
+   [ok] C at the end of the 150,000 iterations is 16.89 and the train loss is the one of the supplement
+
+====================================================================================================
+3. Section 4.4: the figure-eight-data run of the released notebook (seed 22) and the other released runs
+====================================================================================================
+    seed=22                  #seeds for bhh : 5,13,20,22,27,36,48,56,67, -72- ,
+    Init_net_seed=seed    #change to get different network initializations
+    Global_seed=137  #keep fixed to have same collocation points for pde residues
+    scale = 6.3259**(1/3)
+    endTime =6.3259/scale**3
+    layer_size = [1] + [64]*3 + [6]
+    activation = "sin"
+    initializer =tf.keras.initializers.GlorotNormal(seed=Init_net_seed)
+    iterations =60000 #60000
+    learning_rate = 1e-3
+    wr=1     #Lpde weight
+    wd=10    #data weight
+    optimizer=tf.keras.optimizers.AdamW(learning_rate=0.001,weight_decay=0.004)
+    eps = 1e-9
+    num_obs = 30
+    noise_level = 0.2
+    t_test = np.linspace(0,endTime,5000)[:,None]
+    eps=0.0):
+    t_test = np.linspace(0, endTime, 5000)[:, None]
+    T_guess=1.5
+    T_guess=T_guess,verbose=2
+    network state at t = 0 (x, y, vx, vy per body):
+        ('-0.0017325226233571023', '-0.30132452427857426', '-0.4403153063580545', '0.8486700109047128')
+        ('0.1586272792510486', '-0.036795548308399206', '1.7623634022259367', '-0.1663003947393331')
+        ('-0.13367978281539', '0.3370910024013597', '-1.3647501684679668', '-0.6757671467465117')
+    Refined period: 1.53124113686737
+    Error norm: 8.627002902942559e-10
+    Invariant Period T*  : 9.651190382355
+    Angular Momentum Lz  : 5.097e-01
+    Energy               : -3.412124453508
+    Relative correction norm : 4.3009%
+    |L*| = |Lz| |E|^(1/2) = 0.9415   (Broucke A6: T* = 9.651190, |L*| = 0.9415)
+    figure stored with cell 9: network output and data (Figure 7a of the revision)
+    figure stored with cell 19: refined orbit (Figure 7b of the revision)
+   [ok] the notebook holds the network state to full precision, its settings and both figures
+    other figure-eight-data runs in the repository (07-Periodic-orbit-discovery/01-From_Figure-8-to-BHH):
+       git-03-seeded-From-figure-8-to-Lagrange.ipynb              seed   2  iterations 18000  AdamW  refined period 0.7418
+       git-04-seeded-From-figure-8-to-BHH.ipynb                   seed   7  iterations 18000  AdamW  refined period 3.0481
+       git-05-seeded-From-figure-8-to-Lagrange.ipynb              seed  10  iterations 18000  AdamW  refined period 2.2316
+       git-06-seeded-From-figure-8-to-.ipynb                      seed  12  iterations 18000  AdamW  refined period 1.8173
+       git-07-seeded-From-figure-8-to-BHH.ipynb                   seed  14  iterations 18000  AdamW  refined period 1.6170
+       git-08-seeded-From-figure-8-to-.ipynb                      seed  16  iterations 18000  AdamW  refined period 1.5619
+       git-09-seeded-From-figure-8-to-.ipynb                      seed  18  iterations 18000  AdamW  refined period 1.9991
+       git-10-seeded-From-figure-8-to-.ipynb                      seed  19  iterations 18000  AdamW  refined period 1.4950
+       git-11-seeded-From-figure-8-to-BHH-like.ipynb              seed  20  iterations 18000  AdamW  refined period 1.9282
+       git-12-seeded-From-figure-8-to-BHH-like.ipynb              seed  22  iterations 18000  AdamW  refined period 2.5476
+       git-13-seeded-From-figure-8-to-.ipynb                      seed 138  iterations 30000  adam   refined period 1.5834
+       git-14-seeded-adam-From-figure-8-to-other.ipynb            seed 138  iterations 54500  adam   refined period 1.5955
+       git_00_seeded_From_figure_8_to_BHH.ipynb                   seed  13  iterations 18000  AdamW  refined period 2.0641
+       git_01_seeded_From_figure_8_to_BHH.ipynb                   seed 138  iterations 80000  AdamW  refined period 2.5600
+       git_02_seeded_From_figure_8_to_BHH.ipynb                   seed 137  iterations 18000  AdamW  refined period 2.1944
+   [ok] fifteen further figure-eight-data runs are released, with their seeds and budgets
+
+====================================================================================================
+4. Ensembles: versions, seeds, additional training (notes and code of the three ensemble notebooks)
+====================================================================================================
+   08-Seed_ensemble_experiments/01-Lagrange_Glorot_Normal_100seeds/git_Robustness_CM_Cross_family_orbit_discovery_Lagrange_Glorot_Normal.ipynb
+       sd=15
+       Global_seed=137  #keep fixed to have same collocation points for pde residues
+       noise_seed=137  # keep fixed to have same noisy data in every test
+       num_domain = 64
+       num_boundary = 12
+       initializer =tf.keras.initializers.GlorotNormal(seed=Init_net_seed)
+       iterations =40000  # in most tests 40000 epochs where enough
+       learning_rate = 1e-4
+       num_domain=num_domain,
+       num_boundary=num_boundary,
+       lines after the training call (commented out in the released notebook):
+           #===== reterain ============================================
+           #optimizer=tf.keras.optimizers.AdamW(learning_rate=1e-5,weight_decay=0.004)  #0.004
+           #model.compile(optimizer=optimizer,loss_weights=loss_weights)
+           #losshistory,train_state = model.train(iterations=40000)
+           #=====================================================
+           #model.compile("L-BFGS")
+           #losshistory,train_state = model.train()
+       printed: sum = 15.09684484322941
+       printed: norm = 12.032418217136808
+       notes of the notebook:
+           NOTES
+           - Most experiments were performed with a learning rate of
+              1e-4 for 40,000 epochs.
+           - Some difficult cases required additional training. In those
+              cases, training was continued from the last checkpoint using
+              a reduced learning rate (typically 1e-5 or smaller) until
+              satisfactory convergence was achieved.
+           - The final number of training epochs therefore varies between
+              experiments.
+   08-Seed_ensemble_experiments/02-Lagrange_Glorot_Uniform_100seeds/git_Robustness_CM_Cross_family_orbit_discovery_Lagrange_Uniform.ipynb
+      installed in the notebook: deepxde-1.15.0, tensorflow-2.21.0, tf_keras-2.21.0
+       sd=74
+       Global_seed=137  #keep fixed to have same collocation points for pde residues
+       noise_seed=137  # keep fixed to have same noisy data in every test
+       num_domain = 64
+       num_boundary = 12
+       initializer =tf.keras.initializers.GlorotUniform(seed=Init_net_seed)
+       iterations =40000
+       learning_rate = 1e-4
+       num_domain=num_domain,
+       num_boundary=num_boundary,
+       lines after the training call (commented out in the released notebook):
+           #===== reterain ============================================
+           #optimizer=tf.keras.optimizers.AdamW(learning_rate=1e-6,weight_decay=0.004)  #0.004
+           #model.compile(optimizer=optimizer,loss_weights=loss_weights)
+           #losshistory,train_state = model.train(iterations=20000)
+           #=====================================================
+           #model.compile("L-BFGS")
+           #losshistory,train_state = model.train()
+       printed: sum = 5.808169219804356
+       printed: norm = 11.850294578149995
+   08-Seed_ensemble_experiments/03-BHH_Glorot_Uniform_100seeds/git_Robustness_CM_Cross_family_orbit_discovery_from_BHH_noisy_data.ipynb
+       sd=3
+       Global_seed=137  #keep fixed to have same collocation points for pde residues
+       noise_seed=137  # keep fixed to have same noisy data in every test
+       num_domain = 64
+       num_boundary = 12
+       initializer =tf.keras.initializers.GlorotUniform(seed=Init_net_seed)
+       iterations =40000
+       learning_rate = 1e-4
+       num_domain=num_domain,
+       num_boundary=num_boundary,
+       lines after the training call (commented out in the released notebook):
+           #===== reterain ============================================
+           #optimizer=tf.keras.optimizers.AdamW(learning_rate=1e-6,weight_decay=0.004)  #0.004
+           #model.compile(optimizer=optimizer,loss_weights=loss_weights)
+           #losshistory,train_state = model.train(iterations=20000)
+           #=====================================================
+           #model.compile("L-BFGS")
+           #losshistory,train_state = model.train()
+       printed: sum = -1.5630562614768446
+       printed: norm = 12.037845149791734
+   rows of the GU table with a label containing 'bfgs': [('22', 'l-bfgs-L'), ('23', 'l-bfgs-L')]
+
+====================================================================================================
+5. Figure 6(f) of the submission against the images of seed 50 in the repository (BHH-data ensemble)
+====================================================================================================
+    panel (f) against seed_0050_B_refined.png   : mean |pixel difference|  12.88; curves of the panel covered  43.9%
+    panel (f) against seed_0050_B2_refined.png  : mean |pixel difference|   0.00; curves of the panel covered 100.0%
+    panel (f) against seed_0050_B3_refined.png  : mean |pixel difference|  13.69; curves of the panel covered  40.8%
+    full table, seed 50: family B   T = 2.10211  T* = 7.32742  rel_norm 10.43%
+    full table, seed 50: family B2  T = 2.46758  T* = 9.65840  rel_norm 27.44%
+    full table, seed 50: family B3  T = 2.24637  T* = 9.65119  rel_norm 11.42%
+    label under panel (f) in the submission: T = 2.10211, T* = 7.32742, |L*| = 0.78378, Delta IC = 10.4%
+   [ok] panel (f) is the image of the second refinement of seed 50 (seed_0050_B2_refined.png), under the values of the first
+
+====================================================================================================
+6. Figure 7 of the submission against the figures of the released notebook (seed 22)
+====================================================================================================
+    fig_bhh_pinn_solution.png: 702x547 px; notebook figure 702x547 px; mean |pixel difference| 13.65
+    fig_bhh_extrapolated_ics.png: 746x547 px; notebook figure 702x547 px; different size
+    (the submission's panels are another run: its seed is not recorded; panel (b) carries the title 'Numerical with pinn ICs')
+
+SUMMARY: 8 of 8 checks passed

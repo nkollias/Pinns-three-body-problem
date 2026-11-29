@@ -1,0 +1,23 @@
+{
+ "ensembles": {
+  "states": 39,
+  "not_closed": 11,
+  "not_closed_closed_without_rules": 11,
+  "not_closed_lo": 9.06,
+  "not_closed_hi": 42.125,
+  "others": 28,
+  "others_nearer_without_rules": 14,
+  "new_within_10": 5,
+  "new_within_10_labels": [
+   "GU:32",
+   "GN:16",
+   "GN:27",
+   "GN:29",
+   "BHH:33"
+  ],
+  "reasons_of_the_protocol": {
+   "collision": 22,
+   "T_low": 3
+  }
+ }
+}

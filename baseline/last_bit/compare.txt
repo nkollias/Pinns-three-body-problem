@@ -1,0 +1,20 @@
+                          | accepted solution on |  accepted: same  ||    orbit kept by the rule     |   within 10%   |   within 5%   
+set                states |   both  here  there |  periods  orbits ||   same  differs  undetermined |   here   there |   here   there
+A_BHH                 100 |     97     0      0 |        4      38 ||     97        3             0 |     94      94 |     60      58   exact
+A_GN                  100 |     92     0      1 |       10      69 ||     98        2             0 |     81      81 |     77      77   exact
+A_GU                  100 |     96     0      0 |        7      57 ||    100        0             0 |     86      86 |     81      81   exact
+ALL 3 SETS            300 |    285     0      1 |       21     164 ||    295        5             0 |    261     261 |    218     216
+
+300 states. The rule keeps an orbit at the same distance on both machines (or none on both) for 295; a different result for 5 (the same orbit at another distance for 0 of them); undetermined for 0.
+Largest difference of distance among the states counted as same: 0.0000 percentage points.
+Attempts: 45300. Accepted on both 5400, here only 1483, there only 1523: 3006 attempts (6.6%) end differently.
+Closed-form distances (Euler and Lagrange projections) on the two machines agree to 2.2e-14 points.
+Families of the kept orbits (Lagrange / Euler / BHH-like / figure-eight / other / not closed):
+   A_BHH          here   28 /  34 /  22 /   0 /  14 /   2
+                  there  28 /  34 /  23 /   0 /  13 /   2
+   A_GN           here   68 /  14 /  10 /   0 /   1 /   7
+                  there  68 /  14 /  10 /   0 /   1 /   7
+   A_GU           here   72 /  14 /   9 /   0 /   3 /   2
+                  there  72 /  14 /   9 /   0 /   3 /   2
+Rows with an accepted solution whose every value equals this folder's (run time aside): 0 of 285.
+Details: /home/claude/work/rev1127/Revision/baseline/last_bit/compare.csv (one row per state), /home/claude/work/rev1127/Revision/baseline/last_bit/compare.json

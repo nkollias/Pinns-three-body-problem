@@ -1,0 +1,34 @@
+Collision limit D_MIN = 0.0001 instead of 0.01 (guard, acceptance, admissible copies and closed-form orbits)
+         states  run |   shooting solver closes |   orbit kept within 10% |    within 20% | largest increase of a distance
+set                  |        0.01       0.0001 |       0.01       0.0001 |  0.01  0.0001 |
+A_GU        100   16 |          96           99 |         86           86 |    95      96 | +0.0e+00
+A_GN        100   20 |          92           99 |         81           82 |    90      95 | +4.9e-12
+A_BHH       100   29 |          97           98 |         94           95 |    97      98 | +1.3e-15
+B           100  100 |          10           38 |          1            4 |     5      17 | +0.0e+00
+B_clean     100  100 |          56           81 |         19           28 |    45      63 | +1.1e-06
+
+Attempt by attempt, for the ensemble states that were run (151 attempts per state)
+A_GU       2416 attempts: 252 accepted with 0.01, all accepted and identical with 0.0001; 1499 do not end with a collision with 0.01, all end identically; of the 917 that do, 154 are accepted with 0.0001
+A_GN       3020 attempts: 145 accepted with 0.01, all accepted and identical with 0.0001; 1696 do not end with a collision with 0.01, all end identically; of the 1324 that do, 85 are accepted with 0.0001
+A_BHH      4379 attempts: 713 accepted with 0.01, all accepted and identical with 0.0001; 2907 do not end with a collision with 0.01, all end identically; of the 1472 that do, 381 are accepted with 0.0001
+
+Sets run in full: families of the shooting solutions (L / E / BHH-like / figure-eight / other), median of their distance
+B          0.01: 0 / 0 / 4 / 0 / 6   median 23.0%   within 10%: 1
+B        0.0001: 1 / 0 / 12 / 0 / 25   median 25.7%   within 10%: 4
+         BHH-like shooting solutions with D_MIN = 0.0001: {'A1': 12}, smallest distance 18.6%
+B_clean    0.01: 1 / 0 / 19 / 2 / 34   median 14.2%   within 10%: 18
+B_clean  0.0001: 1 / 0 / 23 / 2 / 55   median 14.1%   within 10%: 27
+         BHH-like shooting solutions with D_MIN = 0.0001: {'A1': 12, 'S4': 6, 'A7': 3, 'A6': 1, 'R1': 1}, smallest distance 6.1%
+
+Smallest initial separation of two bodies, and states in which every pair is at least 0.1 apart
+A_GU     smallest 0.3017   median 0.5417   at least 0.1: 100 of 100
+A_GN     smallest 0.2909   median 0.5272   at least 0.1: 100 of 100
+A_BHH    smallest 0.2847   median 0.3849   at least 0.1: 100 of 100
+B        smallest 0.0227   median 0.2503   at least 0.1: 89 of 100
+B_clean  smallest 0.0759   median 0.3448   at least 0.1: 98 of 100
+
+B, initial separation of every pair >= 0.1: 89 of 100 states (all run: True); the shooting solver closes 10 with 0.01 and 36 with 0.0001; orbit kept within 10%: 1 and 4
+   with 0.0001, attempts of these states that end with a collision at the first integration: 4402, from 36 states (initial separation 0.121186 to 0.531680)
+
+Kept shooting orbits of the states that were run: 158; closest approach of two bodies below 0.01 for 11 of them (smallest 0.00031); largest closure error at 1e-13/1e-15: 3.6e-09
+States that gain an orbit within 10%: 14: GN:16 (unmatched, 9.8%, closest approach 0.0255), BHH:33 (unmatched, 8.6%, closest approach 0.1192), rand:17 (unmatched, 7.6%, closest approach 0.0773), rand:81 (unmatched, 1.6%, closest approach 0.0010), rand:82 (unmatched, 9.5%, closest approach 0.0301), randclean:4 (unmatched, 9.5%, closest approach 0.0301), randclean:20 (unmatched, 6.3%, closest approach 0.0008), randclean:28 (unmatched, 5.3%, closest approach 0.0188), randclean:50 (unmatched, 8.9%, closest approach 0.0315), randclean:58 (unmatched, 9.8%, closest approach 0.0274), randclean:60 (unmatched, 9.8%, closest approach 0.0438), randclean:63 (unmatched, 7.3%, closest approach 0.0215), randclean:97 (unmatched, 6.7%, closest approach 0.0075), randclean:100 (R1, 9.6%, closest approach 0.0806)

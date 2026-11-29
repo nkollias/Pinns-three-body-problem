@@ -1,0 +1,300 @@
+set,label,here_family,here_id,here_source,status,here_pct,there_pct_low,there_pct_high,there_orbit_low,there_orbit_high,unknown_T_star,there_family,there_source,there_T_star,there_L_star,closed_here,closed_there,n_accepted_here,n_accepted_there,same_periods,same_orbits
+A_BHH,BHH:1,Lagrange,Lagrange,closed form,same,4.8366,4.8366,4.8366,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,-2.120123869914186,1,1,18,23,0,1
+A_BHH,BHH:3,Broucke,A5,shooting,same,4.7358,4.7358,4.7358,A5,A5,,Broucke,shooting,11.817193508199692,-1.0742058825084773,1,1,34,41,0,0
+A_BHH,BHH:4,Euler,Euler,closed form,same,1.1445,1.1445,1.1445,Euler,Euler,,Euler,closed form,7.853981633974483,-2.498956222831429,1,1,12,11,0,0
+A_BHH,BHH:5,Lagrange,Lagrange,closed form,same,6.9325,6.9325,6.9325,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,-2.1202983905850785,1,1,27,21,0,0
+A_BHH,BHH:6,Lagrange,Lagrange,closed form,same,1.4861,1.4861,1.4861,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,-2.1200099620543718,1,1,12,13,0,0
+A_BHH,BHH:7,Broucke,A6,shooting,same,6.4516,6.4516,6.4516,A6,A6,,Broucke,shooting,9.65119039838672,-0.9414616926064344,1,1,34,35,0,1
+A_BHH,BHH:8,Euler,Euler,closed form,same,1.3805,1.3805,1.3805,Euler,Euler,,Euler,closed form,7.853981633974483,-2.498268854722157,1,1,17,15,0,0
+A_BHH,BHH:9,Lagrange,Lagrange,closed form,same,5.2424,5.2424,5.2424,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,-2.120928326666281,1,1,11,19,0,0
+A_BHH,BHH:10,Lagrange,Lagrange,closed form,same,7.6157,7.6157,7.6157,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,-2.120680485639474,1,1,18,21,0,0
+A_BHH,BHH:2,not closed,,,same,,,,,,,not closed,,,,0,0,0,0,1,1
+A_BHH,BHH:11,Euler,Euler,closed form,same,1.5046,1.5046,1.5046,Euler,Euler,,Euler,closed form,7.853981633974481,-2.497913978938946,1,1,17,17,0,1
+A_BHH,BHH:12,Euler,Euler,closed form,same,0.3165,0.3165,0.3165,Euler,Euler,,Euler,closed form,7.853981633974477,-2.499839033140889,1,1,2,2,1,1
+A_BHH,BHH:13,Euler,Euler,closed form,same,0.1755,0.1755,0.1755,Euler,Euler,,Euler,closed form,7.853981633974483,-2.4992353344161824,1,1,11,13,0,1
+A_BHH,BHH:14,Lagrange,Lagrange,closed form,same,6.0707,6.0707,6.0707,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,-2.1209447544435367,1,1,19,20,0,1
+A_BHH,BHH:15,Lagrange,Lagrange,closed form,same,5.5183,5.5183,5.5183,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237547,-2.121098596448463,1,1,33,31,0,1
+A_BHH,BHH:16,Broucke,A5,shooting,same,5.4089,5.4089,5.4089,A5,A5,,Broucke,shooting,11.817193508199171,1.0742058825084395,1,1,38,36,0,0
+A_BHH,BHH:17,Broucke,A6,shooting,same,4.2001,4.2001,4.2001,A6,A6,,Broucke,shooting,9.651190398386731,0.9414616926064324,1,1,31,35,0,1
+A_BHH,BHH:18,Lagrange,Lagrange,closed form,same,6.2498,6.2498,6.2498,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375545,2.1212074825070006,1,1,14,13,0,0
+A_BHH,BHH:19,other,unmatched,shooting,same,3.997,3.997,3.997,"(18.220, 2.120)","(18.220, 2.120)",,other,shooting,18.220050176940703,-2.1198496515202847,1,1,16,22,0,0
+A_BHH,BHH:20,Euler,Euler,closed form,same,1.7251,1.7251,1.7251,Euler,Euler,,Euler,closed form,7.853981633974479,-2.4992833518182755,1,1,13,18,0,0
+A_BHH,BHH:21,other,unmatched,shooting,same,2.2713,2.2713,2.2713,"(18.220, 2.120)","(18.220, 2.120)",,other,shooting,18.220050176945225,-2.119849651520556,1,1,22,25,0,1
+A_BHH,BHH:22,Euler,Euler,closed form,same,0.2396,0.2396,0.2396,Euler,Euler,,Euler,closed form,7.853981633974482,-2.499745346664746,1,1,15,11,0,0
+A_BHH,BHH:23,Lagrange,Lagrange,closed form,same,6.6631,6.6631,6.6631,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375545,2.120048520307709,1,1,21,14,0,0
+A_BHH,BHH:24,Lagrange,Lagrange,closed form,same,7.5752,7.5752,7.5752,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,-2.120568359502564,1,1,19,21,0,0
+A_BHH,BHH:25,Broucke,A5,shooting,same,1.14,1.14,1.14,A5,A5,,Broucke,shooting,11.817193508199708,-1.0742058825084777,1,1,11,12,0,1
+A_BHH,BHH:27,Lagrange,Lagrange,closed form,same,5.2627,5.2627,5.2627,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,-2.121219820615864,1,1,19,17,0,0
+A_BHH,BHH:28,Broucke,A5,shooting,same,5.2813,5.2813,5.2813,A5,A5,,Broucke,shooting,11.817193508199702,-1.0742058825084728,1,1,39,40,0,1
+A_BHH,BHH:29,Broucke,A6,shooting,same,2.5375,2.5375,2.5375,A6,A6,,Broucke,shooting,9.65119039838655,-0.9414616926064264,1,1,37,34,0,1
+A_BHH,BHH:31,Euler,Euler,closed form,same,1.0807,1.0807,1.0807,Euler,Euler,,Euler,closed form,7.853981633974478,-2.499128256681123,1,1,15,7,0,0
+A_BHH,BHH:32,Euler,Euler,closed form,same,0.9061,0.9061,0.9061,Euler,Euler,,Euler,closed form,7.853981633974482,-2.4998270275696584,1,1,14,9,0,0
+A_BHH,BHH:33,Lagrange,Lagrange,closed form,same,12.5733,12.5733,12.5733,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,-2.1133512214475307,1,1,25,24,0,1
+A_BHH,BHH:35,Broucke,A5,shooting,same,3.6583,3.6583,3.6583,A5,A5,,Broucke,shooting,11.817193508200011,-1.0742058825084917,1,1,29,31,0,0
+A_BHH,BHH:36,Euler,Euler,closed form,same,0.507,0.507,0.507,Euler,Euler,,Euler,closed form,7.853981633974486,-2.4994377221582544,1,1,15,20,0,0
+A_BHH,BHH:37,other,unmatched,shooting,same,8.4795,8.4795,8.4795,"(9.352, 1.958)","(9.352, 1.958)",,other,shooting,9.351806521605928,-1.9583382435966437,1,1,19,21,0,1
+A_BHH,BHH:38,Lagrange,Lagrange,closed form,same,6.7075,6.7075,6.7075,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,-2.1206068277389303,1,1,10,18,0,0
+A_BHH,BHH:40,Lagrange,Lagrange,closed form,same,6.4125,6.4125,6.4125,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,-2.1212996673035227,1,1,21,16,0,0
+A_BHH,BHH:41,Lagrange,Lagrange,closed form,same,9.1098,9.1098,9.1098,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,-2.1186182580562014,1,1,15,12,0,0
+A_BHH,BHH:42,other,unmatched,shooting,same,2.1701,2.1701,2.1701,"(18.220, 2.120)","(18.220, 2.120)",,other,shooting,18.22005017694435,-2.119849651520554,1,1,15,21,0,1
+A_BHH,BHH:43,other,unmatched,shooting,differs,2.4387,7.2188,7.2188,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237552,2.1208240738713937,1,1,11,15,0,0
+A_BHH,BHH:44,Euler,Euler,closed form,same,0.095,0.095,0.095,Euler,Euler,,Euler,closed form,7.853981633974484,-2.499802102482936,1,1,8,7,0,0
+A_BHH,BHH:45,other,unmatched,shooting,same,14.9334,14.9334,14.9334,"(14.652, 0.780)","(14.652, 0.780)",,other,shooting,14.65222285325744,-0.7803258747668222,1,1,25,26,0,1
+A_BHH,BHH:46,other,unmatched,shooting,same,1.9671,1.9671,1.9671,"(18.220, 2.120)","(18.220, 2.120)",,other,shooting,18.220050176942603,-2.119849651520556,1,1,23,26,0,0
+A_BHH,BHH:47,Euler,Euler,closed form,same,1.1119,1.1119,1.1119,Euler,Euler,,Euler,closed form,7.853981633974483,-2.498683361859607,1,1,14,9,0,0
+A_BHH,BHH:48,Euler,Euler,closed form,same,0.41,0.41,0.41,Euler,Euler,,Euler,closed form,7.853981633974482,-2.499776547029177,1,1,13,13,0,0
+A_BHH,BHH:49,other,unmatched,shooting,differs,2.9824,6.6282,6.6282,"(9.352, 1.958)","(9.352, 1.958)",,other,shooting,9.35180652160554,-1.9583382435965648,1,1,21,23,0,0
+A_BHH,BHH:50,Broucke,A9,shooting,same,3.6967,3.6967,3.6967,A9,A9,,Broucke,shooting,17.029063251987,-0.8644634017694917,1,1,41,45,0,1
+A_BHH,BHH:51,Broucke,A7,shooting,same,5.625,5.625,5.625,A7,A7,,Broucke,shooting,7.32742312623275,-0.7837832238915494,1,1,20,16,0,1
+A_BHH,BHH:52,Broucke,A5,shooting,same,3.9281,3.9281,3.9281,A5,A5,,Broucke,shooting,11.817193508200171,-1.0742058825084997,1,1,37,25,0,0
+A_BHH,BHH:54,Lagrange,Lagrange,closed form,same,6.0683,6.0683,6.0683,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237546,-2.119804232490507,1,1,17,21,0,1
+A_BHH,BHH:56,Lagrange,Lagrange,closed form,same,4.7779,4.7779,4.7779,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,-2.121152709951557,1,1,28,25,0,0
+A_BHH,BHH:57,Lagrange,Lagrange,closed form,same,6.3126,6.3126,6.3126,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,-2.1207585761503003,1,1,23,20,0,1
+A_BHH,BHH:58,Broucke,A6,shooting,same,5.4596,5.4596,5.4596,A6,A6,,Broucke,shooting,9.651190398386802,-0.9414616926064386,1,1,30,32,0,0
+A_BHH,BHH:59,Broucke,A6,shooting,same,6.6548,6.6548,6.6548,A6,A6,,Broucke,shooting,9.651190398386603,-0.9414616926064266,1,1,10,14,0,1
+A_BHH,BHH:60,Euler,Euler,closed form,same,0.5993,0.5993,0.5993,Euler,Euler,,Euler,closed form,7.85398163397448,-2.49766013792544,1,1,17,25,0,0
+A_BHH,BHH:61,Lagrange,Lagrange,closed form,same,3.7444,3.7444,3.7444,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375545,-2.121031417161665,1,1,13,9,0,0
+A_BHH,BHH:62,other,unmatched,shooting,same,3.2763,3.2763,3.2763,"(18.220, 2.120)","(18.220, 2.120)",,other,shooting,18.2200501769382,-2.119849651520544,1,1,27,27,0,0
+A_BHH,BHH:63,other,unmatched,shooting,differs,2.3576,4.1055,4.1055,"(14.652, 0.780)","(14.652, 0.780)",,other,shooting,14.652418348094114,-0.7797284154191005,1,1,32,23,0,0
+A_BHH,BHH:67,Broucke,A7,shooting,same,2.2855,2.2855,2.2855,A7,A7,,Broucke,shooting,7.327423126232834,-0.7837832238915499,1,1,44,39,0,1
+A_BHH,BHH:68,Euler,Euler,closed form,same,0.4411,0.4411,0.4411,Euler,Euler,,Euler,closed form,7.853981633974482,-2.499640026316144,1,1,11,12,0,1
+A_BHH,BHH:69,Lagrange,Lagrange,closed form,same,5.3551,5.3551,5.3551,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,-2.1211832357725644,1,1,8,16,0,1
+A_BHH,BHH:70,Lagrange,Lagrange,closed form,same,5.1876,5.1876,5.1876,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237554,-2.1206528160730675,1,1,12,14,0,0
+A_BHH,BHH:71,Euler,Euler,closed form,same,0.422,0.422,0.422,Euler,Euler,,Euler,closed form,7.853981633974485,-2.499217506408545,1,1,9,15,0,0
+A_BHH,BHH:72,other,unmatched,shooting,same,3.1313,3.1313,3.1313,"(14.652, 0.780)","(14.652, 0.780)",,other,shooting,14.65222285325746,-0.7803258747668204,1,1,27,22,0,1
+A_BHH,BHH:73,Euler,Euler,closed form,same,2.3897,2.3897,2.3897,Euler,Euler,,Euler,closed form,7.853981633974486,-2.497189099489244,1,1,21,20,0,0
+A_BHH,BHH:74,Broucke,A5,shooting,same,7.0979,7.0979,7.0979,A5,A5,,Broucke,shooting,11.817193508199036,-1.0742058825084402,1,1,31,38,0,1
+A_BHH,BHH:75,Broucke,A5,shooting,same,2.2728,2.2728,2.2728,A5,A5,,Broucke,shooting,11.817193508199756,-1.07420588250848,1,1,51,29,0,0
+A_BHH,BHH:76,Lagrange,Lagrange,closed form,same,8.1286,8.1286,8.1286,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237556,-2.11881142316186,1,1,13,10,0,0
+A_BHH,BHH:78,Lagrange,Lagrange,closed form,same,5.2994,5.2994,5.2994,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,-2.1212144163153037,1,1,15,16,0,1
+A_BHH,BHH:79,Euler,Euler,closed form,same,1.6592,1.6592,1.6592,Euler,Euler,,Euler,closed form,7.853981633974484,-2.498189173964505,1,1,17,17,0,1
+A_BHH,BHH:80,Lagrange,Lagrange,closed form,same,4.6795,4.6795,4.6795,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,-2.1211387906267256,1,1,19,18,0,1
+A_BHH,BHH:81,Broucke,A6,shooting,same,7.9138,7.9138,7.9138,A6,A6,,Broucke,shooting,9.651190398386596,-0.9414616926064284,1,1,22,21,0,0
+A_BHH,BHH:83,Lagrange,Lagrange,closed form,same,6.3889,6.3889,6.3889,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,-2.1210126965847365,1,1,24,10,0,1
+A_BHH,BHH:84,Euler,Euler,closed form,same,1.2417,1.2417,1.2417,Euler,Euler,,Euler,closed form,7.853981633974485,-2.497775307429717,1,1,15,9,0,0
+A_BHH,BHH:85,Broucke,A7,shooting,same,8.8502,8.8502,8.8502,A7,A7,,Broucke,shooting,7.327423126232819,-0.7837832238915644,1,1,9,10,0,1
+A_BHH,BHH:87,Euler,Euler,closed form,same,0.9722,0.9722,0.9722,Euler,Euler,,Euler,closed form,7.853981633974479,-2.4968834093868018,1,1,24,18,0,0
+A_BHH,BHH:89,Euler,Euler,closed form,same,0.2374,0.2374,0.2374,Euler,Euler,,Euler,closed form,7.853981633974483,-2.4972320769815592,1,1,8,18,0,0
+A_BHH,BHH:90,Broucke,A5,shooting,same,2.1869,2.1869,2.1869,A5,A5,,Broucke,shooting,11.817193508199402,-1.074205882508451,1,1,33,33,0,1
+A_BHH,BHH:91,other,unmatched,shooting,same,3.3622,3.3622,3.3622,"(18.220, 2.120)","(18.220, 2.120)",,other,shooting,18.220050176941434,-2.119849651520548,1,1,21,21,0,1
+A_BHH,BHH:92,Broucke,A5,shooting,same,4.5545,4.5545,4.5545,A5,A5,,Broucke,shooting,11.817193508200448,-1.0742058825085168,1,1,24,33,0,0
+A_BHH,BHH:94,Broucke,A5,shooting,same,5.1475,5.1475,5.1475,A5,A5,,Broucke,shooting,11.817193508200129,-1.0742058825084977,1,1,36,35,0,0
+A_BHH,BHH:95,Broucke,A6,shooting,same,6.0834,6.0834,6.0834,A6,A6,,Broucke,shooting,9.651190398386431,-0.9414616926064204,1,1,17,18,0,1
+A_BHH,BHH:96,Lagrange,Lagrange,closed form,same,7.8497,7.8497,7.8497,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,-2.1208878187949014,1,1,15,14,0,1
+A_BHH,BHH:97,other,unmatched,shooting,same,1.1238,1.1238,1.1238,"(18.220, 2.120)","(18.220, 2.120)",,other,shooting,18.22005017694579,-2.119849651520532,1,1,22,21,0,0
+A_BHH,BHH:98,other,unmatched,shooting,same,1.3587,1.3587,1.3587,"(18.220, 2.120)","(18.220, 2.120)",,other,shooting,18.220050176941776,-2.119849651520549,1,1,26,21,0,1
+A_BHH,BHH:100,not closed,,,same,,,,,,,not closed,,,,0,0,0,0,1,1
+A_BHH,BHH:26,Euler,Euler,closed form,same,0.5247,0.5247,0.5247,Euler,Euler,,Euler,closed form,7.853981633974482,2.4992405507547177,1,1,16,9,0,0
+A_BHH,BHH:30,Euler,Euler,closed form,same,8.8485,8.8485,8.8485,Euler,Euler,,Euler,closed form,7.853981633974478,-2.490573030655683,1,1,28,27,0,1
+A_BHH,BHH:39,Euler,Euler,closed form,same,0.6978,0.6978,0.6978,Euler,Euler,,Euler,closed form,7.853981633974485,-2.49955594753968,1,1,9,10,0,0
+A_BHH,BHH:34,Euler,Euler,closed form,same,1.5022,1.5022,1.5022,Euler,Euler,,Euler,closed form,7.853981633974484,-2.4981659491002017,1,1,8,8,0,0
+A_BHH,BHH:53,Euler,Euler,closed form,same,0.0996,0.0996,0.0996,Euler,Euler,,Euler,closed form,7.853981633974484,-2.499878142138485,1,1,6,8,0,0
+A_BHH,BHH:55,Euler,Euler,closed form,same,0.7595,0.7595,0.7595,Euler,Euler,,Euler,closed form,7.853981633974483,-2.4999784070235727,1,1,8,11,0,0
+A_BHH,BHH:64,Lagrange,Lagrange,closed form,same,5.0774,5.0774,5.0774,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,-2.12126148298892,1,1,21,22,0,1
+A_BHH,BHH:65,Euler,Euler,closed form,same,0.2624,0.2624,0.2624,Euler,Euler,,Euler,closed form,7.853981633974482,-2.498942000054518,1,1,14,14,0,0
+A_BHH,BHH:66,Euler,Euler,closed form,same,0.2383,0.2383,0.2383,Euler,Euler,,Euler,closed form,7.853981633974484,-2.499710278684664,1,1,13,13,0,0
+A_BHH,BHH:77,Euler,Euler,closed form,same,0.1919,0.1919,0.1919,Euler,Euler,,Euler,closed form,7.853981633974484,-2.499153311151815,1,1,13,12,0,1
+A_BHH,BHH:82,Euler,Euler,closed form,same,0.3035,0.3035,0.3035,Euler,Euler,,Euler,closed form,7.853981633974478,-2.4998777046990592,1,1,15,16,0,0
+A_BHH,BHH:86,Euler,Euler,closed form,same,0.7647,0.7647,0.7647,Euler,Euler,,Euler,closed form,7.853981633974484,2.4997738243055303,1,1,11,9,0,0
+A_BHH,BHH:88,Lagrange,Lagrange,closed form,same,17.734,17.734,17.734,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237554,1.8222353015461947,1,1,3,2,0,1
+A_BHH,BHH:93,Euler,Euler,closed form,same,2.7445,2.7445,2.7445,Euler,Euler,,Euler,closed form,7.853981633974487,-2.4976700815920365,1,1,13,14,0,0
+A_BHH,BHH:99,Euler,Euler,closed form,same,30.552,30.552,30.552,Euler,Euler,,Euler,closed form,7.853981633974482,1.4977822772945826,0,0,0,0,1,1
+A_GN,GN:1,Lagrange,Lagrange,closed form,same,0.861,0.861,0.861,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237545,1.9740401648756776,1,1,28,27,0,0
+A_GN,GN:2,Lagrange,Lagrange,closed form,same,0.9102,0.9102,0.9102,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,2.111481572843408,1,1,44,47,0,1
+A_GN,GN:3,Lagrange,Lagrange,closed form,same,1.827,1.827,1.827,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237556,1.915851500079919,1,1,11,12,0,0
+A_GN,GN:4,Lagrange,Lagrange,closed form,same,2.6962,2.6962,2.6962,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,1.922614932827542,1,1,20,22,0,0
+A_GN,GN:5,Lagrange,Lagrange,closed form,same,1.1355,1.1355,1.1355,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,1.9641004032224216,1,1,29,30,0,1
+A_GN,GN:6,Lagrange,Lagrange,closed form,same,1.0184,1.0184,1.0184,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237554,1.915000464812308,1,1,28,25,0,1
+A_GN,GN:7,Lagrange,Lagrange,closed form,same,1.0904,1.0904,1.0904,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,1.8980518036353424,1,1,18,18,0,1
+A_GN,GN:8,Lagrange,Lagrange,closed form,same,0.5821,0.5821,0.5821,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375545,2.0125428173276383,1,1,38,41,0,1
+A_GN,GN:9,Lagrange,Lagrange,closed form,same,2.4294,2.4294,2.4294,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,1.8937992954132647,1,1,25,28,0,0
+A_GN,GN:10,Lagrange,Lagrange,closed form,same,4.3002,4.3002,4.3002,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,2.0119910300702046,1,1,16,22,0,0
+A_GN,GN:11,Euler,Euler,closed form,same,0.6407,0.6407,0.6407,Euler,Euler,,Euler,closed form,7.853981633974484,2.49138296336085,1,1,14,6,0,0
+A_GN,GN:12,Lagrange,Lagrange,closed form,same,0.9781,0.9781,0.9781,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,2.0109642895685997,1,1,33,32,0,0
+A_GN,GN:13,Lagrange,Lagrange,closed form,same,1.2165,1.2165,1.2165,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237547,2.0280072719815365,1,1,30,32,0,1
+A_GN,GN:14,Broucke,A7,shooting,same,11.8082,11.8082,11.8082,A7,A7,,Broucke,shooting,7.327423126233232,0.7837832238915553,1,1,3,2,0,1
+A_GN,GN:15,Broucke,S4,shooting,same,8.8379,8.8379,8.8379,S4,S4,,Broucke,shooting,9.658403183384689,1.041806693505206,1,1,34,27,0,1
+A_GN,GN:16,Lagrange,Lagrange,closed form,same,27.7278,27.7278,27.7278,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,1.5943987873058407,1,1,5,5,1,1
+A_GN,GN:18,Lagrange,Lagrange,closed form,same,1.2445,1.2445,1.2445,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,1.9035657942062607,1,1,20,26,0,1
+A_GN,GN:19,Broucke,A7,shooting,same,18.0524,18.0524,18.0524,A7,A7,,Broucke,shooting,7.327423126233185,0.7837832238915533,1,1,22,14,0,1
+A_GN,GN:21,Lagrange,Lagrange,closed form,same,1.4728,1.4728,1.4728,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,1.9548873078684272,1,1,28,21,0,0
+A_GN,GN:23,Lagrange,Lagrange,closed form,same,0.7327,0.7327,0.7327,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,2.029861974436222,1,1,37,36,0,0
+A_GN,GN:25,Lagrange,Lagrange,closed form,same,1.1285,1.1285,1.1285,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.014047787721441,1,1,40,40,0,0
+A_GN,GN:26,Lagrange,Lagrange,closed form,same,0.9238,0.9238,0.9238,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237554,1.932407033008352,1,1,25,32,0,0
+A_GN,GN:27,Broucke,A6,shooting,same,10.3726,10.3726,10.3726,A6,A6,,Broucke,shooting,9.651190398386444,0.9414616926064217,1,1,20,23,0,1
+A_GN,GN:28,not closed,,,same,,,,,,,not closed,,,,0,0,0,0,1,1
+A_GN,GN:30,Lagrange,Lagrange,closed form,same,0.707,0.707,0.707,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.065102444654185,1,1,47,54,0,0
+A_GN,GN:31,Lagrange,Lagrange,closed form,same,0.9093,0.9093,0.9093,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237546,1.9158976462748385,1,1,18,19,0,1
+A_GN,GN:32,Euler,Euler,closed form,same,4.9228,4.9228,4.9228,Euler,Euler,,Euler,closed form,7.853981633974485,2.4830388947069686,1,1,15,16,0,0
+A_GN,GN:33,Broucke,A7,shooting,same,12.9224,12.9224,12.9224,A7,A7,,Broucke,shooting,7.327423126233185,0.7837832238915547,1,1,2,2,1,1
+A_GN,GN:34,Euler,Euler,closed form,same,2.5771,2.5771,2.5771,Euler,Euler,,Euler,closed form,7.853981633974479,2.4961273674565576,1,1,31,27,0,1
+A_GN,GN:35,Euler,Euler,closed form,same,0.7717,0.7717,0.7717,Euler,Euler,,Euler,closed form,7.853981633974481,2.498281487795799,1,1,27,22,0,1
+A_GN,GN:36,Broucke,A7,shooting,same,16.6202,16.6202,16.6202,A7,A7,,Broucke,shooting,7.327423126233149,0.7837832238915532,1,1,27,25,0,1
+A_GN,GN:37,Lagrange,Lagrange,closed form,same,1.2868,1.2868,1.2868,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,1.9318481627245816,1,1,16,23,0,1
+A_GN,GN:38,Lagrange,Lagrange,closed form,same,0.2754,0.2754,0.2754,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237552,2.029812802640835,1,1,28,26,0,1
+A_GN,GN:39,Lagrange,Lagrange,closed form,same,0.5834,0.5834,0.5834,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,1.906370428835204,1,1,18,12,0,1
+A_GN,GN:41,Lagrange,Lagrange,closed form,same,0.9833,0.9833,0.9833,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,2.0409710532025755,1,1,41,46,0,1
+A_GN,GN:42,Lagrange,Lagrange,closed form,same,1.1889,1.1889,1.1889,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,2.1097535681426267,1,1,50,54,0,1
+A_GN,GN:43,Lagrange,Lagrange,closed form,same,0.8459,0.8459,0.8459,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.04502498455875,1,1,35,42,0,0
+A_GN,GN:45,Lagrange,Lagrange,closed form,same,0.6821,0.6821,0.6821,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,1.9505863597393116,1,1,29,25,0,1
+A_GN,GN:46,Lagrange,Lagrange,closed form,same,2.6343,2.6343,2.6343,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237557,2.018126601289066,1,1,19,21,0,0
+A_GN,GN:48,other,unmatched,shooting,same,7.586,7.586,7.586,"(10.073, 2.282)","(10.073, 2.282)",,other,shooting,10.073152749420585,2.2824885466840152,1,1,18,23,0,1
+A_GN,GN:49,Lagrange,Lagrange,closed form,same,0.3653,0.3653,0.3653,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,2.0264870606730465,1,1,33,39,0,1
+A_GN,GN:50,Lagrange,Lagrange,closed form,same,1.5055,1.5055,1.5055,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,1.9408156779416417,1,1,32,25,0,1
+A_GN,GN:51,Lagrange,Lagrange,closed form,same,0.9082,0.9082,0.9082,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,1.9462354273043636,1,1,26,17,0,1
+A_GN,GN:52,Euler,Euler,closed form,same,2.8506,2.8506,2.8506,Euler,Euler,,Euler,closed form,7.853981633974481,2.480641903405968,1,1,11,16,0,0
+A_GN,GN:53,Lagrange,Lagrange,closed form,same,1.0122,1.0122,1.0122,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237544,2.037684543809329,1,1,29,24,0,1
+A_GN,GN:54,Broucke,A7,shooting,same,16.2319,16.2319,16.2319,A7,A7,,Broucke,shooting,7.327423126233236,0.7837832238915506,1,1,3,3,0,1
+A_GN,GN:55,Lagrange,Lagrange,closed form,same,4.9136,4.9136,4.9136,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,-2.1198683665376747,1,1,18,18,0,0
+A_GN,GN:56,Lagrange,Lagrange,closed form,same,1.668,1.668,1.668,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,1.946234432970339,1,1,28,25,0,1
+A_GN,GN:57,Lagrange,Lagrange,closed form,same,1.1337,1.1337,1.1337,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,1.979157784758801,1,1,12,19,0,1
+A_GN,GN:58,Lagrange,Lagrange,closed form,same,0.8682,0.8682,0.8682,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,2.0527612197523437,1,1,37,40,0,0
+A_GN,GN:60,Broucke,A7,shooting,same,10.8481,10.8481,10.8481,A7,A7,,Broucke,shooting,7.327423126233221,0.7837832238915552,1,1,13,16,0,1
+A_GN,GN:63,Lagrange,Lagrange,closed form,same,2.4614,2.4614,2.4614,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375545,2.048358981761078,1,1,40,45,0,1
+A_GN,GN:64,Lagrange,Lagrange,closed form,same,0.926,0.926,0.926,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,2.0289342591386017,1,1,32,33,0,1
+A_GN,GN:65,Lagrange,Lagrange,closed form,same,0.8914,0.8914,0.8914,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,1.9450001701833972,1,1,21,20,0,1
+A_GN,GN:67,Euler,Euler,closed form,same,2.4969,2.4969,2.4969,Euler,Euler,,Euler,closed form,7.853981633974481,2.4772148585328178,1,1,14,21,0,0
+A_GN,GN:68,Lagrange,Lagrange,closed form,same,0.7944,0.7944,0.7944,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,1.9769882594338404,1,1,30,29,0,0
+A_GN,GN:69,Lagrange,Lagrange,closed form,same,2.605,2.605,2.605,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,2.026017695774445,1,1,33,37,0,0
+A_GN,GN:70,Lagrange,Lagrange,closed form,same,0.3083,0.3083,0.3083,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375545,2.0579012656752744,1,1,43,47,0,0
+A_GN,GN:71,Lagrange,Lagrange,closed form,same,0.8398,0.8398,0.8398,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,1.9535017806559196,1,1,28,23,0,0
+A_GN,GN:72,Lagrange,Lagrange,closed form,same,1.1446,1.1446,1.1446,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,1.9605561717236448,1,1,28,34,0,1
+A_GN,GN:73,Lagrange,Lagrange,closed form,same,1.6539,1.6539,1.6539,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237547,1.9003278289108736,1,1,24,20,0,1
+A_GN,GN:74,Lagrange,Lagrange,closed form,same,2.244,2.244,2.244,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,1.9385924152998435,1,1,25,18,0,1
+A_GN,GN:76,Euler,Euler,closed form,same,9.5113,9.5113,9.5113,Euler,Euler,,Euler,closed form,7.853981633974487,2.4973096844389766,1,1,17,7,0,0
+A_GN,GN:77,Lagrange,Lagrange,closed form,same,15.1996,15.1996,15.1996,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,1.847348113975664,1,1,7,6,0,1
+A_GN,GN:79,Lagrange,Lagrange,closed form,same,2.5731,2.5731,2.5731,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,1.90145553263356,1,1,8,8,0,1
+A_GN,GN:81,Lagrange,Lagrange,closed form,same,0.9254,0.9254,0.9254,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237546,2.033016205311491,1,1,37,33,0,0
+A_GN,GN:82,Lagrange,Lagrange,closed form,same,0.8722,0.8722,0.8722,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,1.9370037901255763,1,1,30,30,0,0
+A_GN,GN:83,Lagrange,Lagrange,closed form,same,0.8947,0.8947,0.8947,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,2.038907068991493,1,1,24,28,0,1
+A_GN,GN:85,Lagrange,Lagrange,closed form,same,0.8622,0.8622,0.8622,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.117619524127937,1,1,55,55,0,1
+A_GN,GN:86,Euler,Euler,closed form,same,1.7726,1.7726,1.7726,Euler,Euler,,Euler,closed form,7.853981633974478,2.4970255803425694,1,1,30,40,0,0
+A_GN,GN:87,Lagrange,Lagrange,closed form,same,1.2446,1.2446,1.2446,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,1.9662258440642475,1,1,20,22,0,1
+A_GN,GN:89,Lagrange,Lagrange,closed form,same,0.8231,0.8231,0.8231,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.1152661699352437,1,1,53,60,0,1
+A_GN,GN:90,Lagrange,Lagrange,closed form,same,0.8181,0.8181,0.8181,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.059501035115012,1,1,51,51,0,1
+A_GN,GN:91,Lagrange,Lagrange,closed form,same,0.6814,0.6814,0.6814,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,1.90960205427862,1,1,26,27,0,1
+A_GN,GN:92,Lagrange,Lagrange,closed form,same,0.4147,0.4147,0.4147,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237542,1.9290466731234688,1,1,23,26,0,0
+A_GN,GN:94,Lagrange,Lagrange,closed form,same,0.7175,0.7175,0.7175,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.116515873357968,1,1,43,48,0,0
+A_GN,GN:95,Lagrange,Lagrange,closed form,same,0.9772,0.9772,0.9772,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,1.891218666385472,1,1,14,27,0,0
+A_GN,GN:96,Lagrange,Lagrange,closed form,same,1.0788,1.0788,1.0788,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.067521487895837,1,1,40,44,0,0
+A_GN,GN:97,Lagrange,Lagrange,closed form,same,0.9446,0.9446,0.9446,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.045340898669026,1,1,39,30,0,0
+A_GN,GN:98,Lagrange,Lagrange,closed form,same,0.9131,0.9131,0.9131,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.037621135642341,1,1,32,38,0,1
+A_GN,GN:100,Lagrange,Lagrange,closed form,same,0.6445,0.6445,0.6445,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.055672970181404,1,1,38,37,0,0
+A_GN,GN:22,Euler,Euler,closed form,same,5.9965,5.9965,5.9965,Euler,Euler,,Euler,closed form,7.853981633974478,2.4964145866211176,1,1,15,15,0,1
+A_GN,GN:24,Lagrange,Lagrange,closed form,same,1.4954,1.4954,1.4954,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237554,1.9189481042758036,1,1,22,25,0,0
+A_GN,GN:29,not closed,,,same,,,,,,,not closed,,,,0,0,0,0,1,1
+A_GN,GN:59,Lagrange,Lagrange,closed form,same,1.5405,1.5405,1.5405,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,1.948140139364005,1,1,16,15,0,1
+A_GN,GN:61,Euler,Euler,closed form,same,1.0594,1.0594,1.0594,Euler,Euler,,Euler,closed form,7.853981633974482,2.499685922384812,1,1,21,24,0,0
+A_GN,GN:66,Broucke,S4,shooting,same,14.9489,14.9489,14.9489,S4,S4,,Broucke,shooting,9.65840318338348,-1.0418066935052843,1,1,3,2,0,1
+A_GN,GN:75,Euler,Euler,closed form,same,1.4174,1.4174,1.4174,Euler,Euler,,Euler,closed form,7.853981633974483,2.4974396960726883,1,1,12,17,0,1
+A_GN,GN:84,Euler,Euler,closed form,same,2.556,2.556,2.556,Euler,Euler,,Euler,closed form,7.853981633974484,2.499455833117515,1,1,18,15,0,1
+A_GN,GN:88,Lagrange,Lagrange,closed form,same,2.3685,2.3685,2.3685,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237547,1.9211337727503308,1,1,7,10,0,0
+A_GN,GN:80,Broucke,A7,shooting,same,22.848,22.848,22.848,A7,A7,,Broucke,shooting,7.327423126233374,0.7837832238915549,1,1,6,6,1,1
+A_GN,GN:44,Euler,Euler,closed form,differs,34.6739,24.4662,24.4662,"(7.312, 0.755)","(7.312, 0.755)",,other,shooting,7.311587755112384,0.7550958563041653,0,1,0,1,0,0
+A_GN,GN:20,Lagrange,Lagrange,closed form,same,2.5786,2.5786,2.5786,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.004210733207053,1,1,14,17,0,0
+A_GN,GN:40,not closed,,,same,,,,,,,not closed,,,,0,0,0,0,1,1
+A_GN,GN:62,not closed,,,same,,,,,,,not closed,,,,0,0,0,0,1,1
+A_GN,GN:47,not closed,,,same,,,,,,,not closed,,,,0,0,0,0,1,1
+A_GN,GN:93,not closed,,,same,,,,,,,not closed,,,,0,0,0,0,1,1
+A_GN,GN:99,Euler,Euler,closed form,same,0.4927,0.4927,0.4927,Euler,Euler,,Euler,closed form,7.853981633974485,2.477827959046919,1,1,11,13,0,0
+A_GN,GN:78,not closed,,,same,,,,,,,not closed,,,,0,0,0,0,1,1
+A_GU,GU:1,Lagrange,Lagrange,closed form,same,0.5481,0.5481,0.5481,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237546,1.952459117042905,1,1,31,26,0,1
+A_GU,GU:2,Lagrange,Lagrange,closed form,same,0.5378,0.5378,0.5378,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237546,2.0453776129257406,1,1,34,31,0,0
+A_GU,GU:3,Broucke,A5,shooting,same,10.1517,10.1517,10.1517,A5,A5,,Broucke,shooting,11.817193508199896,1.0742058825084926,1,1,36,36,0,1
+A_GU,GU:4,Euler,Euler,closed form,same,0.4254,0.4254,0.4254,Euler,Euler,,Euler,closed form,7.853981633974487,2.4991020687604277,1,1,17,22,0,1
+A_GU,GU:5,Lagrange,Lagrange,closed form,same,1.1149,1.1149,1.1149,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,1.9844026833209527,1,1,35,39,0,1
+A_GU,GU:6,Lagrange,Lagrange,closed form,same,0.883,0.883,0.883,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,1.9894741936626932,1,1,24,30,0,1
+A_GU,GU:7,Broucke,A7,shooting,same,21.6086,21.6086,21.6086,A7,A7,,Broucke,shooting,7.327423126233343,0.7837832238915537,1,1,24,16,0,1
+A_GU,GU:8,Euler,Euler,closed form,same,1.3107,1.3107,1.3107,Euler,Euler,,Euler,closed form,7.853981633974482,2.48195973102734,1,1,16,11,0,0
+A_GU,GU:9,Lagrange,Lagrange,closed form,same,0.9386,0.9386,0.9386,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.0447349651397504,1,1,37,35,0,0
+A_GU,GU:10,Lagrange,Lagrange,closed form,same,0.4289,0.4289,0.4289,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,1.9709500504064597,1,1,33,28,0,1
+A_GU,GU:11,Lagrange,Lagrange,closed form,same,0.3834,0.3834,0.3834,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,2.0470691888658914,1,1,33,40,0,0
+A_GU,GU:12,Lagrange,Lagrange,closed form,same,0.7415,0.7415,0.7415,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.000580609447993,1,1,32,30,0,1
+A_GU,GU:13,Lagrange,Lagrange,closed form,same,0.3201,0.3201,0.3201,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,1.915672490330151,1,1,11,15,0,1
+A_GU,GU:14,Lagrange,Lagrange,closed form,same,1.0038,1.0038,1.0038,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237545,1.9033598716646425,1,1,24,26,0,0
+A_GU,GU:15,Broucke,A5,shooting,same,12.2047,12.2047,12.2047,A5,A5,,Broucke,shooting,11.817193508199818,1.074205882508482,1,1,22,21,0,1
+A_GU,GU:16,Lagrange,Lagrange,closed form,same,1.4203,1.4203,1.4203,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237547,1.8914752247283204,1,1,21,21,0,0
+A_GU,GU:17,Lagrange,Lagrange,closed form,same,24.2346,24.2346,24.2346,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,0.7875568294329797,0,0,0,0,1,1
+A_GU,GU:18,Euler,Euler,closed form,same,0.5096,0.5096,0.5096,Euler,Euler,,Euler,closed form,7.853981633974481,2.4965438723175417,1,1,16,12,0,0
+A_GU,GU:19,Lagrange,Lagrange,closed form,same,2.7903,2.7903,2.7903,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,2.0123728788484705,1,1,6,13,0,1
+A_GU,GU:20,Broucke,A6,shooting,same,10.969,10.969,10.969,A6,A6,,Broucke,shooting,9.65119039838656,0.9414616926064252,1,1,8,12,0,1
+A_GU,GU:21,Lagrange,Lagrange,closed form,same,6.5717,6.5717,6.5717,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,-2.119892819814632,1,1,20,22,0,1
+A_GU,GU:24,Broucke,S4,shooting,same,8.1558,8.1558,8.1558,S4,S4,,Broucke,shooting,9.658403183383642,1.0418066935054386,1,1,35,32,0,1
+A_GU,GU:26,Euler,Euler,closed form,same,1.1244,1.1244,1.1244,Euler,Euler,,Euler,closed form,7.853981633974483,2.4996060243555127,1,1,10,18,0,0
+A_GU,GU:29,not closed,,,same,,,,,,,not closed,,,,0,0,0,0,1,1
+A_GU,GU:30,Lagrange,Lagrange,closed form,same,10.6597,10.6597,10.6597,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.069810075580991,1,1,38,37,0,1
+A_GU,GU:31,Lagrange,Lagrange,closed form,same,0.8278,0.8278,0.8278,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,1.886889344409784,1,1,14,21,0,1
+A_GU,GU:35,Lagrange,Lagrange,closed form,same,1.3452,1.3452,1.3452,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,1.9053523998514157,1,1,27,28,0,1
+A_GU,GU:36,Lagrange,Lagrange,closed form,same,1.2184,1.2184,1.2184,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,2.1172544812150846,1,1,58,50,0,1
+A_GU,GU:37,Lagrange,Lagrange,closed form,same,0.8069,0.8069,0.8069,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,1.951663422220564,1,1,27,29,0,1
+A_GU,GU:38,Lagrange,Lagrange,closed form,same,1.2118,1.2118,1.2118,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.0056395062954517,1,1,27,24,0,1
+A_GU,GU:39,Lagrange,Lagrange,closed form,same,0.2027,0.2027,0.2027,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237545,2.06455567652487,1,1,39,35,0,0
+A_GU,GU:40,Lagrange,Lagrange,closed form,same,1.495,1.495,1.495,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.1029913686366597,1,1,44,33,0,0
+A_GU,GU:41,Lagrange,Lagrange,closed form,same,1.9619,1.9619,1.9619,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237552,1.9283644031812208,1,1,20,19,0,0
+A_GU,GU:42,Lagrange,Lagrange,closed form,same,1.2038,1.2038,1.2038,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237552,1.9311536042418616,1,1,29,26,0,0
+A_GU,GU:43,Lagrange,Lagrange,closed form,same,1.9037,1.9037,1.9037,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375545,2.0190204582427658,1,1,36,43,0,1
+A_GU,GU:45,Lagrange,Lagrange,closed form,same,0.6972,0.6972,0.6972,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,2.1197522205240995,1,1,44,47,0,0
+A_GU,GU:46,Lagrange,Lagrange,closed form,same,1.0897,1.0897,1.0897,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237552,1.938811267659684,1,1,30,34,0,1
+A_GU,GU:48,Lagrange,Lagrange,closed form,same,0.7373,0.7373,0.7373,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,1.9182897327383035,1,1,24,22,0,0
+A_GU,GU:49,Lagrange,Lagrange,closed form,same,1.3062,1.3062,1.3062,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237547,2.0460477617820363,1,1,45,43,0,0
+A_GU,GU:50,Lagrange,Lagrange,closed form,same,1.4994,1.4994,1.4994,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,2.0198055531541828,1,1,45,36,0,0
+A_GU,GU:51,Broucke,A7,shooting,same,16.7916,16.7916,16.7916,A7,A7,,Broucke,shooting,7.327423126233229,0.7837832238915549,1,1,5,2,0,1
+A_GU,GU:52,Lagrange,Lagrange,closed form,same,1.5232,1.5232,1.5232,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237552,1.9678813285644845,1,1,28,26,0,0
+A_GU,GU:53,Lagrange,Lagrange,closed form,same,1.7759,1.7759,1.7759,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.0418039325554664,1,1,37,40,0,1
+A_GU,GU:54,Lagrange,Lagrange,closed form,same,0.5972,0.5972,0.5972,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237552,2.0190205872963207,1,1,24,19,0,1
+A_GU,GU:55,Lagrange,Lagrange,closed form,same,0.382,0.382,0.382,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.008940095879088,1,1,33,29,0,1
+A_GU,GU:56,Lagrange,Lagrange,closed form,same,0.4482,0.4482,0.4482,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,2.052950531568662,1,1,30,39,0,1
+A_GU,GU:58,Lagrange,Lagrange,closed form,same,1.0398,1.0398,1.0398,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.004004105502859,1,1,29,37,0,1
+A_GU,GU:59,Lagrange,Lagrange,closed form,same,3.122,3.122,3.122,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,1.9918098380651388,1,1,16,21,0,1
+A_GU,GU:61,Lagrange,Lagrange,closed form,same,1.4357,1.4357,1.4357,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.10798788298935,1,1,61,57,0,0
+A_GU,GU:62,Lagrange,Lagrange,closed form,same,0.7281,0.7281,0.7281,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,2.0398198199072626,1,1,45,44,0,0
+A_GU,GU:63,Lagrange,Lagrange,closed form,same,1.1426,1.1426,1.1426,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,2.052062922528075,1,1,38,38,0,1
+A_GU,GU:66,Lagrange,Lagrange,closed form,same,1.9635,1.9635,1.9635,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,1.9889567641899728,1,1,42,47,0,1
+A_GU,GU:67,Lagrange,Lagrange,closed form,same,1.0891,1.0891,1.0891,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237549,2.0451467743094582,1,1,34,37,0,0
+A_GU,GU:68,Lagrange,Lagrange,closed form,same,0.8387,0.8387,0.8387,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,1.9123297370107983,1,1,25,24,0,1
+A_GU,GU:69,Lagrange,Lagrange,closed form,same,1.0545,1.0545,1.0545,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,2.0140001758508657,1,1,32,25,0,1
+A_GU,GU:71,Euler,Euler,closed form,same,1.9905,1.9905,1.9905,Euler,Euler,,Euler,closed form,7.853981633974487,2.499445072357372,1,1,22,16,0,0
+A_GU,GU:72,Lagrange,Lagrange,closed form,same,1.2867,1.2867,1.2867,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237545,2.055464039414313,1,1,39,27,0,1
+A_GU,GU:73,Lagrange,Lagrange,closed form,same,0.8446,0.8446,0.8446,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237546,1.9884377585370876,1,1,40,39,0,1
+A_GU,GU:74,Broucke,A5,shooting,same,7.6214,7.6214,7.6214,A5,A5,,Broucke,shooting,11.81719350819978,1.0742058825084797,1,1,32,38,0,1
+A_GU,GU:75,Lagrange,Lagrange,closed form,same,1.0844,1.0844,1.0844,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,1.9824845028832203,1,1,31,36,0,0
+A_GU,GU:76,other,unmatched,shooting,same,8.7207,8.7207,8.7207,"(9.352, 1.958)","(9.352, 1.958)",,other,shooting,9.351806521606044,-1.9583382435966412,1,1,29,30,0,1
+A_GU,GU:77,Euler,Euler,closed form,same,1.2914,1.2914,1.2914,Euler,Euler,,Euler,closed form,7.853981633974487,2.499023380485872,1,1,21,17,0,0
+A_GU,GU:79,Lagrange,Lagrange,closed form,same,0.8345,0.8345,0.8345,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,1.917563757700416,1,1,18,16,0,1
+A_GU,GU:80,Lagrange,Lagrange,closed form,same,2.2241,2.2241,2.2241,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237547,2.020828511849289,1,1,28,30,0,0
+A_GU,GU:81,Lagrange,Lagrange,closed form,same,1.0273,1.0273,1.0273,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237546,1.9779178910691584,1,1,19,25,0,1
+A_GU,GU:82,Lagrange,Lagrange,closed form,same,0.6217,0.6217,0.6217,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.048148793842506,1,1,39,38,0,1
+A_GU,GU:83,Lagrange,Lagrange,closed form,same,1.1012,1.1012,1.1012,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237547,2.016650421405316,1,1,20,30,0,1
+A_GU,GU:84,Lagrange,Lagrange,closed form,same,1.4057,1.4057,1.4057,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.045979923582665,1,1,40,42,0,1
+A_GU,GU:85,Lagrange,Lagrange,closed form,same,1.2964,1.2964,1.2964,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,2.0558806679393045,1,1,34,45,0,1
+A_GU,GU:86,Lagrange,Lagrange,closed form,same,1.1362,1.1362,1.1362,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237552,2.0113953798385427,1,1,21,23,0,1
+A_GU,GU:87,Lagrange,Lagrange,closed form,same,0.7135,0.7135,0.7135,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,2.013674812484902,1,1,21,22,0,1
+A_GU,GU:88,Lagrange,Lagrange,closed form,same,0.6981,0.6981,0.6981,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,2.04416519218648,1,1,39,23,0,0
+A_GU,GU:89,Lagrange,Lagrange,closed form,same,1.3309,1.3309,1.3309,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237548,2.008150461421881,1,1,36,29,0,0
+A_GU,GU:90,Lagrange,Lagrange,closed form,same,0.3851,0.3851,0.3851,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237555,2.0309089584372386,1,1,24,33,0,1
+A_GU,GU:91,Lagrange,Lagrange,closed form,same,0.4211,0.4211,0.4211,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,1.9437156533691868,1,1,38,34,0,1
+A_GU,GU:92,Lagrange,Lagrange,closed form,same,1.6455,1.6455,1.6455,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,1.9084353596725436,1,1,28,32,0,1
+A_GU,GU:93,Lagrange,Lagrange,closed form,same,6.6097,6.6097,6.6097,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,-2.121133964722093,1,1,16,16,0,1
+A_GU,GU:94,Lagrange,Lagrange,closed form,same,1.0026,1.0026,1.0026,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,2.0491219190495045,1,1,45,39,0,0
+A_GU,GU:95,Lagrange,Lagrange,closed form,same,0.3898,0.3898,0.3898,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,2.1163783562570013,1,1,52,45,0,0
+A_GU,GU:96,Lagrange,Lagrange,closed form,same,0.793,0.793,0.793,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237547,1.9935685041184217,1,1,28,29,0,0
+A_GU,GU:97,Lagrange,Lagrange,closed form,same,1.4792,1.4792,1.4792,Lagrange,Lagrange,,Lagrange,closed form,6.66432440723755,1.9287346318959544,1,1,21,20,0,0
+A_GU,GU:98,Lagrange,Lagrange,closed form,same,2.23,2.23,2.23,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,1.9432291488240951,1,1,26,24,0,1
+A_GU,GU:99,Euler,Euler,closed form,same,43.1038,43.1038,43.1038,Euler,Euler,,Euler,closed form,7.853981633974485,0.954187693269605,0,0,0,0,1,1
+A_GU,GU:100,other,unmatched,shooting,same,10.9107,10.9107,10.9107,"(9.918, 2.277)","(9.918, 2.277)",,other,shooting,9.917804789882906,2.277259944776518,1,1,13,17,0,0
+A_GU,GU:25,Euler,Euler,closed form,same,0.6945,0.6945,0.6945,Euler,Euler,,Euler,closed form,7.85398163397448,2.4990254700084207,1,1,17,23,0,0
+A_GU,GU:22,Lagrange,Lagrange,closed form,same,2.1706,2.1706,2.1706,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237546,1.9697913873702215,1,1,14,13,0,0
+A_GU,GU:23,other,unmatched,shooting,same,17.181,17.181,17.181,"(9.686, 0.647)","(9.686, 0.647)",,other,shooting,9.685903780498384,0.647317840158639,1,1,19,13,0,0
+A_GU,GU:27,Broucke,A7,shooting,same,12.804,12.804,12.804,A7,A7,,Broucke,shooting,7.327423126233223,0.7837832238915551,1,1,1,1,1,1
+A_GU,GU:28,Euler,Euler,closed form,same,2.491,2.491,2.491,Euler,Euler,,Euler,closed form,7.853981633974485,2.4986847893750777,1,1,30,29,0,1
+A_GU,GU:33,Euler,Euler,closed form,same,2.0442,2.0442,2.0442,Euler,Euler,,Euler,closed form,7.853981633974483,2.4989472173808243,1,1,19,21,0,0
+A_GU,GU:34,Lagrange,Lagrange,closed form,same,0.7223,0.7223,0.7223,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237546,2.031098882869469,1,1,30,34,0,0
+A_GU,GU:44,Euler,Euler,closed form,same,0.4066,0.4066,0.4066,Euler,Euler,,Euler,closed form,7.853981633974484,2.4996428320102044,1,1,21,21,0,1
+A_GU,GU:60,Euler,Euler,closed form,same,0.7211,0.7211,0.7211,Euler,Euler,,Euler,closed form,7.853981633974482,2.499781095978616,1,1,25,24,0,0
+A_GU,GU:65,Lagrange,Lagrange,closed form,same,1.5367,1.5367,1.5367,Lagrange,Lagrange,,Lagrange,closed form,6.6643244072375465,1.989842171196549,1,1,23,24,0,1
+A_GU,GU:70,Broucke,A6,shooting,same,11.1995,11.1995,11.1995,A6,A6,,Broucke,shooting,9.651190398386522,0.9414616926064264,1,1,19,17,0,0
+A_GU,GU:78,Euler,Euler,closed form,same,4.082,4.082,4.082,Euler,Euler,,Euler,closed form,7.853981633974475,2.4988595107649374,1,1,19,14,0,0
+A_GU,GU:32,not closed,,,differs,,26.167,26.167,A1,A1,,Broucke,shooting,4.959828633500139,-1.0149536144303386,0,1,0,1,0,0
+A_GU,GU:64,Lagrange,Lagrange,closed form,same,1.5118,1.5118,1.5118,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237553,1.990622485932647,1,1,17,13,0,0
+A_GU,GU:57,Euler,Euler,closed form,same,0.6943,0.6943,0.6943,Euler,Euler,,Euler,closed form,7.853981633974482,2.499888764759973,1,1,21,23,0,1
+A_GU,GU:47,Lagrange,Lagrange,closed form,same,1.5059,1.5059,1.5059,Lagrange,Lagrange,,Lagrange,closed form,6.664324407237551,1.9378434667366893,1,1,24,22,0,1

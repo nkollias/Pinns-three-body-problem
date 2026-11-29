@@ -1,0 +1,252 @@
+====================================================================================================
+1. TRAINING ORBITS AND OBSERVATIONS
+lagrange: E=-3.326192 Lz=-0.755953 L*=-1.378695 T=1.098589 T*=6.664324 closure(1e-13)=9.8e-13 window/T=0.9103 noise RMS=0.03008 t_obs in [0.067,0.945]
+bhh: E=-4.533016 Lz=0.442190 L*=+0.941462 T=1.000000 T*=9.651190 closure(1e-13)=7.1e-08 window/T=1.0000 noise RMS=0.03252 t_obs in [0.067,0.945]
+fig8: E=-4.402588 T*=9.237661 closure at T=1: 4.6e-05
+BHH training orbit = refined solution of GU seed 15 of the released table (family B, T = 1.9576839728, rel_norm 18.03%), scaled to T = 1: True
+trainable C at the end of the released run: 16.892432950369663; C^4 = 8.143e+04
+====================================================================================================
+2. ENSEMBLES (family = family of the orbit kept by the protocol)
+GU: closed 98; refine median 1.22%; <5%: 81, <10%: 86; RMSE min 0.2000 = 6.65 x noise; L_r median 5.24e-03; L_d median 0.256
+   Lagrange     n= 72 refine 1.1 (0.7--1.5)         RMSE mean 0.210 (0.200-0.344) = 6.97 x noise; loss 0.276
+   Euler        n= 14 refine 1.2 (0.7--2.0)         RMSE mean 0.280 (0.256-0.284) = 9.32 x noise; loss 0.480
+   Broucke      n=  9 refine 11.2 (10.2--12.8)      RMSE mean 0.244 (0.232-0.263) = 8.10 x noise; loss 0.397
+   figure-eight n=  0 refine ---                    RMSE mean nan (nan-nan) = nan x noise; loss nan
+   other        n=  3 refine 10.9 (9.8--14.0)       RMSE mean 0.275 (0.236-0.301) = 9.13 x noise; loss 0.495
+   not closed   n=  2 refine ---                    RMSE mean 0.242 (0.238-0.247) = 8.05 x noise; loss 0.370
+   Lagrange orbits within 10%: 70 (e 0.013-0.457); farther: 2 (e up to 0.929) | Euler within 10%: 13 (e <= 0.120); farther: 1 (e up to 0.924)
+   Lagrange orbits: |L*| 0.788-2.121 (e 0.013-0.929); max equilateral measure 2.5e-13
+   Euler orbits: |L*| 0.954-2.500 (e <= 0.924); max collinearity measure 0.0e+00; middle body of the kept orbit: {2: np.int64(14)} (within 10%: {2: np.int64(13)})
+   Broucke: A5 (3), A7 (3), A6 (2), S4 (1) | other: unmatched $T^*$: 9.352, 9.686, 9.918
+   original family label (statistics.csv) vs family of the kept orbit:
+family       Broucke  Euler  Lagrange  not closed  other
+orig_family                                             
+B                  9      0         1           1      1
+E                  0     11         0           0      0
+L                  0      0        71           0      0
+other              0      3         0           1      2
+   family returned by shooting alone (rows) vs family of the kept orbit (columns):
+family           Broucke  Euler  Lagrange  not closed  other
+family_shooting                                             
+Broucke                9      0         0           0      0
+Euler                  0     12         0           0      0
+Lagrange               0      0        71           0      0
+not closed             0      1         1           2      0
+other                  0      1         0           0      3
+   within 10% of a Euler orbit (closed form): 13; shooting alone returns a Euler orbit for 12 of them; for the other 1 it returns {'other': 1} at [10.1]% (closed form: [0.5]%); median ratio shooting / closed-form distance where both give Euler: 1.1
+   within 10% of a Lagrange orbit (closed form): 70; shooting alone returns a Lagrange orbit for 70 of them; for the other 0 it returns {} at []% (closed form: []%); median ratio shooting / closed-form distance where both give Lagrange: 1.0
+GN: closed 93; refine median 1.14%; <5%: 77, <10%: 81; RMSE min 0.2000 = 6.65 x noise; L_r median 5.54e-03; L_d median 0.256
+   Lagrange     n= 68 refine 1.0 (0.8--1.5)         RMSE mean 0.206 (0.200-0.290) = 6.86 x noise; loss 0.262
+   Euler        n= 14 refine 2.5 (1.1--4.4)         RMSE mean 0.277 (0.235-0.285) = 9.21 x noise; loss 0.468
+   Broucke      n= 10 refine 13.9 (11.1--16.5)      RMSE mean 0.248 (0.231-0.267) = 8.23 x noise; loss 0.395
+   figure-eight n=  0 refine ---                    RMSE mean nan (nan-nan) = nan x noise; loss nan
+   other        n=  1 refine 7.6 (7.6--7.6)         RMSE mean 0.279 (0.279-0.279) = 9.27 x noise; loss 0.470
+   not closed   n=  7 refine ---                    RMSE mean 0.240 (0.235-0.244) = 7.98 x noise; loss 0.362
+   Lagrange orbits within 10%: 66 (e 0.037-0.453); farther: 2 (e up to 0.660) | Euler within 10%: 13 (e <= 0.135); farther: 1 (e up to 0.852)
+   Lagrange orbits: |L*| 1.594-2.120 (e 0.037-0.660); max equilateral measure 3.3e-14
+   Euler orbits: |L*| 1.310-2.500 (e <= 0.852); max collinearity measure 0.0e+00; middle body of the kept orbit: {2: np.int64(14)} (within 10%: {2: np.int64(13)})
+   Broucke: A7 (7), S4 (2), A6 (1) | other: unmatched $T^*$: 10.073
+   original family label (statistics.csv) vs family of the kept orbit:
+family       Broucke  Euler  Lagrange  not closed  other
+orig_family                                             
+B                  9      0         1           3      0
+E                  0     11         0           0      0
+IA_1               1      0         0           0      0
+L                  0      0        66           0      0
+other              0      3         1           4      1
+   family returned by shooting alone (rows) vs family of the kept orbit (columns):
+family           Broucke  Euler  Lagrange  not closed  other
+family_shooting                                             
+Broucke               10      0         0           0      0
+Euler                  0      7         0           0      0
+Lagrange               0      0        67           0      0
+not closed             0      1         0           7      0
+other                  0      6         1           0      1
+   within 10% of a Euler orbit (closed form): 13; shooting alone returns a Euler orbit for 7 of them; for the other 6 it returns {'other': 6} at [10.1, 8.7, 9.9, 7.5, 9.8, 7.1]% (closed form: [0.6, 4.9, 0.8, 2.5, 9.5, 6.0]%); median ratio shooting / closed-form distance where both give Euler: 1.0
+   within 10% of a Lagrange orbit (closed form): 66; shooting alone returns a Lagrange orbit for 66 of them; for the other 0 it returns {} at []% (closed form: []%); median ratio shooting / closed-form distance where both give Lagrange: 1.0
+BH: closed 98; refine median 3.51%; <5%: 60, <10%: 94; RMSE min 0.1017 = 3.13 x noise; L_r median 9.15e-03; L_d median 0.332
+   Lagrange     n= 28 refine 6.2 (5.2--7.1)         RMSE mean 0.218 (0.152-0.324) = 6.69 x noise; loss 0.301
+   Euler        n= 34 refine 0.7 (0.3--1.3)         RMSE mean 0.235 (0.102-0.426) = 7.22 x noise; loss 0.355
+   Broucke      n= 22 refine 4.9 (3.7--6.0)         RMSE mean 0.269 (0.237-0.313) = 8.26 x noise; loss 0.516
+   figure-eight n=  0 refine ---                    RMSE mean nan (nan-nan) = nan x noise; loss nan
+   other        n= 14 refine 2.7 (2.2--3.3)         RMSE mean 0.231 (0.152-0.314) = 7.12 x noise; loss 0.349
+   not closed   n=  2 refine ---                    RMSE mean 0.372 (0.371-0.373) = 11.43 x noise; loss 0.884
+   Lagrange orbits within 10%: 26 (e 0.004-0.050); farther: 2 (e up to 0.512) | Euler within 10%: 33 (e <= 0.087); farther: 1 (e up to 0.801)
+   Lagrange orbits: |L*| 1.822-2.121 (e 0.004-0.512); max equilateral measure 2.7e-14
+   Euler orbits: |L*| 1.498-2.500 (e <= 0.801); max collinearity measure 0.0e+00; middle body of the kept orbit: {2: np.int64(33), 3: np.int64(1)} (within 10%: {2: np.int64(33)})
+   Broucke: A5 (11), A6 (7), A7 (3), A9 (1) | other: unmatched $T^*$: 9.352, 14.652 (3), 18.220 (10)
+   original family label (statistics.csv) vs family of the kept orbit:
+family       Broucke  Euler  Lagrange  not closed  other
+orig_family                                             
+B                 22      4         0           0      2
+E                  0     17         0           0      0
+IA_1               0      0         0           1      0
+L                  0      0        27           0     11
+other              0     13         1           1      1
+   family returned by shooting alone (rows) vs family of the kept orbit (columns):
+family           Broucke  Euler  Lagrange  not closed  other
+family_shooting                                             
+Broucke               22      1         0           0      0
+Euler                  0     20         0           0      0
+Lagrange               0      0        27           0      0
+not closed             0      1         0           2      0
+other                  0     12         1           0     14
+   within 10% of a Euler orbit (closed form): 33; shooting alone returns a Euler orbit for 20 of them; for the other 13 it returns {'other': 12, 'Broucke': 1} at [8.0, 28.1, 8.6, 8.0, 8.5, 7.9, 8.3, 7.7, 7.7, 11.1, 9.1, 6.8, 7.6]% (closed form: [1.1, 0.3, 1.7, 1.1, 0.4, 1.7, 1.2, 1.5, 0.1, 0.8, 0.3, 0.8, 2.7]%); median ratio shooting / closed-form distance where both give Euler: 1.0
+   within 10% of a Lagrange orbit (closed form): 26; shooting alone returns a Lagrange orbit for 26 of them; for the other 0 it returns {} at []% (closed form: []%); median ratio shooting / closed-form distance where both give Lagrange: 1.0
+three ensembles: within 10% of an Euler orbit 59 states, shooting alone returns Euler for 39; missed 20: closed-form distance 0.1-9.5%, shooting kept another orbit at 6.8-28.1% (0 not closed); within 10% of a Lagrange orbit 162, shooting Lagrange for 162; median ratio shooting/closed-form distance: Lagrange 1.0, Euler 1.0; family differs from shooting-only for 26 of 300 states
+family-mean misfit / noise over the families of the three ensembles: 6.7-9.3; seeds that do not close: 8.0-11.4
+BH: T*=14.65222 |L*|=0.78033 (n=3); closure at T/2: 0.41-0.73; A7: T*=7.32742 |L*|=0.78378
+BH: data orbit A6 kept for 7 seeds (refine 2.5-7.9%), opposite sense of rotation in 6
+Lagrange data: A6 kept for GU:20 (11.0%), GU:70 (11.2%), GN:27 (10.4%)
+GN seed 66, refined orbit of the submission: T* = 9.2376827495, L* = +5.0e-12: entry V.1.B of the catalogue (T* - V.1.B = -1.3e-09; T* - V.1.A = +1.5e-06); choreography defect 2.05% of the norm (the choreography re-converged from published initial conditions: T* = 9.2376812507, defect 8.2e-12)
+GN seed 66: figure-eight of the submission T*=9.2376827: 54.67% to the initial condition returned by the solver, 17.91% to the orbit (scale 0.700); protocol keeps S4 at 14.9% (to its returned initial condition: 36.0%)
+GN seed 17 (network trained on 27 Nov 2026; the released row repeats seed 16): train loss 0.256; protocol keeps Lagrange at 0.84%; shooting alone: Lagrange at 0.85%
+GU: 16 seeds listed after seed 100 in the released full table [22, 23, 25, 27, 28, 32, 33, 34, 44, 47, 57, 60, 64, 65, 70, 78]: orbit kept within 10% for 12 (not closed 1); the other 84 seeds: 74
+GN: 19 seeds listed after seed 100 in the released full table [20, 22, 24, 29, 40, 44, 47, 55, 59, 61, 62, 66, 75, 78, 80, 84, 88, 93, 99]: orbit kept within 10% for 10 (not closed 6); the other 81 seeds: 71
+BH: 15 seeds listed after seed 100 in the released full table [26, 30, 34, 39, 53, 55, 64, 65, 66, 77, 82, 86, 88, 93, 99]: orbit kept within 10% for 13 (not closed 0); the other 85 seeds: 81
+   GU seed 3: original T*=19.3024 (24.52%); protocol: Broucke A5 10.2%
+   GN seed 47: original T*=19.3024 (42.69%); protocol: not closed  nan%
+   GN seed 44: original T*=9.9197 (59.19%); protocol: Euler Euler 34.7%
+   BHH seed 50, refinement row 0 of the released full table: T=2.10211 T*=7.32742 |L*|=0.78378 rel=10.43%
+   BHH seed 50, refinement row 1 of the released full table: T=2.46758 T*=9.65840 |L*|=1.04181 rel=27.44%
+   BHH seed 7 (statistics): T=1.97936 T*=7.32742 rel=7.82%
+====================================================================================================
+3. TESTS
+chi2 GU vs GN: [[72, 14, 9, 5], [68, 14, 10, 8]] chi2=0.859 dof=3 p=0.835 V=0.066 min expected 6.5; paired: same 56/100 (expected 52%), L->other 21, other->L 17, McNemar p=0.627
+chi2 GU vs BH: [[72, 14, 9, 5], [28, 34, 22, 16]] chi2=38.907 dof=3 p=1.82e-08 V=0.441 min expected 10.5; paired: same 31/100 (expected 28%), L->other 54, other->L 10, McNemar p=2e-08
+   robustness, families counted only within 20%: GU vs GN: [[71, 13, 8, 8], [67, 13, 9, 11]] chi2=0.65 p=0.885 (min expected 8.5)
+   robustness, families counted only within 20%: GU vs BH: [[71, 13, 8, 8], [28, 33, 22, 17]] chi2=37.15 p=4.29e-08 (min expected 12.5)
+   robustness, families counted only within 10%: GU vs GN: [[70, 13, 2, 15], [66, 13, 1, 20]] chi2=1.17 p=0.761 (min expected 1.5)
+   robustness, families counted only within 10%: GU vs BH: [[70, 13, 2, 15], [26, 33, 22, 19]] chi2=46.00 p=5.67e-10 (min expected 12.0)
+====================================================================================================
+4. BASELINE (protocol applied to control states)
+GU   A_GU             SHOOTING closed  96 | L/E/Broucke/fig8/other 71/12/9/0/4 | median    1.3% | <5%:  80 <10%:  85 || NEAREST ORBIT with an orbit  98 | 72/14/9/0/3 | median    1.2% | <5%:  81 <10%:  86 (Lagrange 70, Euler 13) | Broucke by shooting: A5 (3), A7 (3), A6 (2), S4 (1) [7.6-21.6%] | fig8 at --- | A6: 2
+GN   A_GN             SHOOTING closed  92 | L/E/Broucke/fig8/other 67/7/10/0/8 | median    1.3% | <5%:  73 <10%:  80 || NEAREST ORBIT with an orbit  93 | 68/14/10/0/1 | median    1.1% | <5%:  77 <10%:  81 (Lagrange 66, Euler 13) | Broucke by shooting: A7 (7), S4 (2), A6 (1) [8.8-22.8%] | fig8 at --- | A6: 1
+BH   A_BHH            SHOOTING closed  97 | L/E/Broucke/fig8/other 27/20/23/0/27 | median    5.1% | <5%:  47 <10%:  92 || NEAREST ORBIT with an orbit  98 | 28/34/22/0/14 | median    3.5% | <5%:  60 <10%:  94 (Lagrange 26, Euler 33) | Broucke by shooting: A5 (11), A6 (7), A7 (3), A1 (1), A9 (1) [1.1-28.1%] | fig8 at --- | A6: 7
+Bq   B                SHOOTING closed  10 | L/E/Broucke/fig8/other 0/0/4/0/6 | median   23.0% | <5%:   0 <10%:   1 || NEAREST ORBIT with an orbit  52 | 23/21/3/0/5 | median   37.6% | <5%:   0 <10%:   1 (Lagrange 0, Euler 0) | Broucke by shooting: A1 (3), R3 (1) [22.5-44.5%] | fig8 at --- | A6: 0
+Bc   B_clean          SHOOTING closed  56 | L/E/Broucke/fig8/other 1/0/19/2/34 | median   14.2% | <5%:   4 <10%:  18 || NEAREST ORBIT with an orbit  84 | 22/16/13/2/31 | median   18.4% | <5%:   4 <10%:  19 (Lagrange 1, Euler 0) | Broucke by shooting: A1 (9), S4 (4), A7 (3), A6 (2), A2 (1) [5.4-51.1%] | fig8 at 9.3\%, 9.6\% | A6: 2
+LLa  C_lagrange_0.02  SHOOTING closed  75 | L/E/Broucke/fig8/other 70/0/0/0/5 | median    9.2% | <5%:  27 <10%:  40 || NEAREST ORBIT with an orbit 100 | 100/0/0/0/0 | median    1.4% | <5%: 100 <10%: 100 (Lagrange 100, Euler 0) | Broucke by shooting: --- [-------%] | fig8 at --- | A6: 0
+LLb  C_lagrange_0.05  SHOOTING closed  48 | L/E/Broucke/fig8/other 34/0/5/0/9 | median   33.1% | <5%:   4 <10%:  13 || NEAREST ORBIT with an orbit 100 | 100/0/0/0/0 | median    3.4% | <5%: 100 <10%: 100 (Lagrange 100, Euler 0) | Broucke by shooting: A1 (5) [69.0-70.8%] | fig8 at --- | A6: 0
+LLc  C_lagrange_0.10  SHOOTING closed  28 | L/E/Broucke/fig8/other 13/0/5/0/10 | median   53.1% | <5%:   0 <10%:   7 || NEAREST ORBIT with an orbit 100 | 100/0/0/0/0 | median    7.4% | <5%:  13 <10%: 100 (Lagrange 100, Euler 0) | Broucke by shooting: A1 (5) [65.0-75.4%] | fig8 at --- | A6: 0
+LLd  C_lagrange_0.20  SHOOTING closed  37 | L/E/Broucke/fig8/other 4/0/11/0/22 | median   53.6% | <5%:   0 <10%:   2 || NEAREST ORBIT with an orbit 100 | 100/0/0/0/0 | median   14.4% | <5%:   1 <10%:  16 (Lagrange 16, Euler 0) | Broucke by shooting: A1 (11) [56.9-83.7%] | fig8 at --- | A6: 0
+LLe  C_lagrange_0.40  SHOOTING closed  34 | L/E/Broucke/fig8/other 2/0/14/0/18 | median   48.0% | <5%:   0 <10%:   0 || NEAREST ORBIT with an orbit 100 | 99/0/0/0/1 | median   25.1% | <5%:   1 <10%:   3 (Lagrange 3, Euler 0) | Broucke by shooting: A1 (14) [44.9-74.0%] | fig8 at --- | A6: 0
+LLf  C_lagrange_0.60  SHOOTING closed  31 | L/E/Broucke/fig8/other 1/0/13/0/17 | median   40.7% | <5%:   0 <10%:   1 || NEAREST ORBIT with an orbit  97 | 77/9/5/0/6 | median   37.5% | <5%:   0 <10%:   1 (Lagrange 0, Euler 0) | Broucke by shooting: A1 (10), R1 (2), S122 (1) [8.8-82.5%] | fig8 at --- | A6: 0
+BBa  C_bhh_0.02       SHOOTING closed  87 | L/E/Broucke/fig8/other 0/0/73/0/14 | median    1.8% | <5%:  62 <10%:  81 || NEAREST ORBIT with an orbit  89 | 0/2/73/0/14 | median    1.8% | <5%:  62 <10%:  81 (Lagrange 0, Euler 0) | Broucke by shooting: A6 (50), A8 (7), S4 (4), A7 (4), A9 (4), A5 (3), A11 (1) [0.7-15.9%] | fig8 at --- | A6: 50
+BBb  C_bhh_0.05       SHOOTING closed  60 | L/E/Broucke/fig8/other 0/0/39/0/21 | median    5.0% | <5%:  30 <10%:  42 || NEAREST ORBIT with an orbit  69 | 2/7/39/0/21 | median    5.9% | <5%:  30 <10%:  42 (Lagrange 0, Euler 0) | Broucke by shooting: A6 (15), A7 (6), A8 (4), A5 (3), S4 (3), A4 (2), A9 (2), A3 (2), A11 (1), A1 (1) [1.9-41.3%] | fig8 at --- | A6: 15
+BBc  C_bhh_0.10       SHOOTING closed  33 | L/E/Broucke/fig8/other 0/0/23/0/10 | median    9.0% | <5%:   6 <10%:  19 || NEAREST ORBIT with an orbit  66 | 22/12/23/0/9 | median   23.0% | <5%:   6 <10%:  19 (Lagrange 0, Euler 0) | Broucke by shooting: S4 (10), A7 (4), A1 (4), A5 (3), A6 (1), A9 (1) [3.5-43.5%] | fig8 at --- | A6: 1
+BBd  C_bhh_0.20       SHOOTING closed  20 | L/E/Broucke/fig8/other 0/0/13/0/7 | median   16.0% | <5%:   1 <10%:   3 || NEAREST ORBIT with an orbit  82 | 42/23/10/0/7 | median   29.7% | <5%:   1 <10%:   3 (Lagrange 0, Euler 0) | Broucke by shooting: A1 (5), A7 (5), A2 (1), S4 (1), A6 (1) [2.4-46.4%] | fig8 at --- | A6: 1
+BBe  C_bhh_0.40       SHOOTING closed  16 | L/E/Broucke/fig8/other 0/0/10/0/6 | median   29.1% | <5%:   0 <10%:   1 || NEAREST ORBIT with an orbit  64 | 24/26/9/0/5 | median   44.1% | <5%:   0 <10%:   1 (Lagrange 0, Euler 0) | Broucke by shooting: A1 (6), A6 (2), A7 (1), S4 (1) [7.7-58.5%] | fig8 at --- | A6: 2
+BBf  C_bhh_0.60       SHOOTING closed   9 | L/E/Broucke/fig8/other 0/0/4/0/5 | median   28.0% | <5%:   0 <10%:   0 || NEAREST ORBIT with an orbit  46 | 18/20/3/0/5 | median   45.4% | <5%:   0 <10%:   0 (Lagrange 0, Euler 0) | Broucke by shooting: A1 (2), A5 (1), A7 (1) [21.9-63.7%] | fig8 at --- | A6: 0
+FFa  C_fig8_0.02      SHOOTING closed  76 | L/E/Broucke/fig8/other 0/0/7/57/12 | median    1.5% | <5%:  64 <10%:  65 || NEAREST ORBIT with an orbit  90 | 14/0/7/57/12 | median    1.6% | <5%:  64 <10%:  65 (Lagrange 0, Euler 0) | Broucke by shooting: A1 (4), A6 (2), A7 (1) [26.9-37.3%] | fig8 at 0.4\%, 0.6\%, 0.6\%, 0.6\%, 0.7\%, 0.9\%, 0.9\%, 0.9\%, 0.9\%, 0.9\%, 1.0\%, 1.0\%, 1.0\%, 1.0\%, 1.1\%, 1.1\%, 1.1\%, 1.1\%, 1.1\%, 1.2\%, 1.2\%, 1.2\%, 1.2\%, 1.2\%, 1.3\%, 1.3\%, 1.3\%, 1.3\%, 1.3\%, 1.3\%, 1.3\%, 1.3\%, 1.4\%, 1.4\%, 1.4\%, 1.4\%, 1.4\%, 1.5\%, 1.5\%, 1.5\%, 1.6\%, 1.6\%, 1.6\%, 1.6\%, 1.6\%, 1.6\%, 1.6\%, 1.6\%, 1.6\%, 1.7\%, 1.7\%, 1.8\%, 1.8\%, 1.8\%, 1.8\%, 2.0\%, 2.0\% | A6: 2
+FFb  C_fig8_0.05      SHOOTING closed  28 | L/E/Broucke/fig8/other 0/0/7/15/6 | median    3.9% | <5%:  17 <10%:  17 || NEAREST ORBIT with an orbit  65 | 30/7/7/15/6 | median   50.7% | <5%:  17 <10%:  17 (Lagrange 0, Euler 0) | Broucke by shooting: A1 (3), A5 (1), S4 (1), A4 (1), A7 (1) [13.2-37.4%] | fig8 at 1.4\%, 1.9\%, 2.1\%, 2.3\%, 2.3\%, 2.4\%, 2.5\%, 2.8\%, 3.1\%, 3.3\%, 3.6\%, 3.8\%, 3.8\%, 4.0\%, 4.5\% | A6: 0
+FFc  C_fig8_0.10      SHOOTING closed  16 | L/E/Broucke/fig8/other 0/0/9/5/2 | median   14.6% | <5%:   3 <10%:   7 || NEAREST ORBIT with an orbit  63 | 23/24/9/5/2 | median   49.5% | <5%:   3 <10%:   7 (Lagrange 0, Euler 0) | Broucke by shooting: A1 (5), A7 (2), A4 (1), S4 (1) [9.7-38.9%] | fig8 at 3.8\%, 4.0\%, 5.4\%, 6.5\%, 8.1\% | A6: 0
+FFd  C_fig8_0.20      SHOOTING closed  25 | L/E/Broucke/fig8/other 0/0/15/1/9 | median   26.5% | <5%:   2 <10%:   6 || NEAREST ORBIT with an orbit  83 | 14/44/15/1/9 | median   46.1% | <5%:   2 <10%:   6 (Lagrange 0, Euler 0) | Broucke by shooting: A1 (11), S4 (2), S122 (1), A5 (1) [11.6-37.0%] | fig8 at 16.6\% | A6: 0
+FFe  C_fig8_0.40      SHOOTING closed  12 | L/E/Broucke/fig8/other 0/0/9/0/3 | median   28.0% | <5%:   1 <10%:   1 || NEAREST ORBIT with an orbit  76 | 25/39/9/0/3 | median   48.8% | <5%:   1 <10%:   1 (Lagrange 0, Euler 0) | Broucke by shooting: A1 (8), A6 (1) [23.1-37.8%] | fig8 at --- | A6: 1
+FFf  C_fig8_0.60      SHOOTING closed  13 | L/E/Broucke/fig8/other 0/0/11/0/2 | median   32.7% | <5%:   0 <10%:   0 || NEAREST ORBIT with an orbit  45 | 8/25/10/0/2 | median   46.1% | <5%:   0 <10%:   1 (Lagrange 0, Euler 1) | Broucke by shooting: A1 (9), A7 (2) [17.9-58.5%] | fig8 at --- | A6: 0
+Fisher (<10%) network vs random: largest p 4.086e-19
+Broucke closures by shooting GU vs B': 9 vs 19 (Fisher p=0.065); with refine <20%: 8 vs 7 (p=1.00); <10%: 2 vs 3
+Broucke closures by shooting GN vs B': 10 vs 19 (Fisher p=0.11); with refine <20%: 9 vs 7 (p=0.80); <10%: 1 vs 3
+Fisher (shooting alone, <10%) BH 92 vs BBa 81: p=0.037
+Fisher (shooting alone, <10%) BH 92 vs BBb 42: p=1.5\times10^{-14}
+Fisher (shooting alone, <10%) BH 92 vs BBc 19: p=1.9\times10^{-27}
+perturbed figure-eight orbit (600 states): Broucke closures by shooting 58, smallest refinement distance 9.7%
+perturbed Lagrange orbit (600 states): Broucke closures by shooting 48, smallest refinement distance 8.8%
+control states 2000: Euler returned by the solver 0; Lagrange returned by the solver from non-Lagrange controls 1; within 10% of an Euler orbit (closed form) 1 (smallest Euler distance of any control state 5.4%; nearest orbit is Euler for 275); non-Lagrange controls within 10% of a Lagrange orbit 1
+figure-eight-data network state of the released notebook (06-Cross-family, seed 22; full precision): protocol keeps A6 at 1.87%, T=1.613271 (k=1), T*=9.651190, L*=+0.9415, E=-3.2955; to the initial condition returned by the solver 4.45%
+   refinement made in the notebook (one run, T_guess 1.5): T=1.531241, T*=9.651190382, |L*|=0.941462: nearest catalogue entry A6 at 1.6e-08; its initial condition is 4.2% from the centred state
+figure-eight-data network state printed in Table 9 of the submission (4 decimals, centred; another run, seed not recorded): protocol keeps A6 at 1.96%, T=1.546819 (k=2), T*=9.651190, L*=-0.9415
+smallest refinement distance of a Broucke-family orbit closed by shooting from random states (B, B'): 5.4%
+====================================================================================================
+5. EPOCH SWEEPS (protocol family per checkpoint)
+sweep_GN
+f       Lagrange  Euler  Broucke  other  not closed
+ep                                                 
+20000          6      8        8      6           3
+40000          8     11        8      4           0
+60000         11     10        7      1           2
+80000         13      8        4      4           2
+160000        17      7        1      4           2
+   40k -> 160k:
+160000    Broucke  Euler  Lagrange  not closed  other
+40000                                                
+Broucke         0      0         7           1      0
+Euler           1      7         0           0      3
+Lagrange        0      0         8           0      0
+other           0      0         2           1      1
+   seeds leaving the Lagrange family at a later checkpoint: [80]; same family at all checkpoints: 9/31; figure-eight kept for 3 checkpoint states [('sweepGN:28:20000', 34.5), ('sweepGN:28:40000', 17.3), ('sweepGN:29:20000', 28.2)]
+   ensemble families of the sweep seeds: {'Euler': 11, 'Broucke': 9, 'Lagrange': 8, 'not closed': 3}
+   RMSE median per checkpoint {20000: 0.2745, 40000: 0.2493, 60000: 0.2394, 80000: 0.2324, 160000: 0.1992}; min at 160k 0.1971 = 6.55 x noise; decreasing 40k->160k for 31/31
+   sweep 40k state vs ensemble state: median rel. diff 8.9e-04, >1% for 6 seeds, max 0.228
+sweep_BHH
+f       Lagrange  Euler  Broucke  other  not closed
+ep                                                 
+20000          3      9       11      7           0
+40000          7      9       13      1           0
+60000          5      9       14      2           0
+80000          5      9       14      2           0
+160000         6      9       14      1           0
+   40k -> 160k:
+160000    Broucke  Euler  Lagrange  other
+40000                                    
+Broucke        13      0         0      0
+Euler           0      9         0      0
+Lagrange        0      0         6      1
+other           1      0         0      0
+   seeds leaving the Lagrange family at a later checkpoint: [9, 10, 15]; same family at all checkpoints: 20/30; figure-eight kept for 0 checkpoint states []
+Lagrange sweep seeds = all 13 seeds labelled BHH and all 11 labelled Euler in the submission, and the first 7 labelled Lagrange: True
+BHH sweep seeds = the first 16 labelled BHH (of 28), the first 7 labelled Lagrange and the first 7 labelled Euler, among the seeds not trained further: True
+====================================================================================================
+6. CHECKS
+largest |Floquet multiplier|: Lagrange training orbit 368.2; BHH training orbit 1.000
+largest centre-of-mass offset (position or velocity) of a kept orbit: 3.3e-16
+kept shooting orbits: 638; the re-convergence of the nearest point at 1e-13/1e-15 moved it by at most 5.0e-05 of its norm (median 8.8e-08); smallest two-body distance along a kept shooting orbit: 0.0100
+closed-form projections not admitted: 2078 (all sets, both families); nearest of them to its state: 11.06% (none within 10%)
+A_GU: identical network states: none
+A_GN: identical network states: none
+A_BHH: identical network states: none
+A_GU: angular momentum of the data orbit -0.756; network states with the opposite sign: 96 of 100 (smallest |L_z| of a network state 0.012)
+A_GN: angular momentum of the data orbit -0.756; network states with the opposite sign: 98 of 100 (smallest |L_z| of a network state 0.006)
+A_BHH: angular momentum of the data orbit +0.442; network states with the opposite sign: 90 of 100 (smallest |L_z| of a network state 0.013)
+all kept orbits: 2156; largest closure error at 1e-13/1e-15: 4.1e-09; multiple covers found (k>1): 38 [['randclean:25', 3.0], ['randclean:38', 2.0], ['bhh-2%:4', 2.0], ['bhh-2%:23', 2.0], ['bhh-2%:29', 2.0], ['bhh-2%:32', 2.0], ['bhh-2%:41', 2.0], ['bhh-2%:44', 2.0], ['bhh-2%:48', 2.0], ['bhh-2%:51', 2.0], ['bhh-2%:55', 2.0], ['bhh-2%:59', 2.0], ['bhh-2%:72', 2.0], ['bhh-2%:73', 2.0], ['bhh-2%:83', 3.0], ['bhh-2%:84', 2.0], ['bhh-2%:94', 2.0], ['bhh-5%:3', 2.0], ['bhh-5%:7', 2.0], ['bhh-5%:19', 3.0], ['bhh-5%:20', 2.0], ['bhh-5%:32', 2.0], ['bhh-5%:31', 2.0], ['bhh-5%:41', 2.0], ['bhh-5%:47', 2.0], ['bhh-5%:62', 2.0], ['bhh-5%:87', 2.0], ['bhh-5%:93', 2.0], ['bhh-10%:22', 2.0], ['bhh-10%:75', 2.0], ['fig8-2%:20', 2.0], ['fig8-2%:27', 2.0], ['fig8-2%:33', 2.0], ['fig8-2%:58', 3.0], ['fig8-2%:97', 2.0], ['fig8-40%:60', 2.0], ['sweepBHH:16:160000', 2.0], ['sweepBHH:51:160000', 2.0]]
+second machine (arm64), GU ensemble, accepted solution with the smallest solver distance: closed on both 96; closed on one machine only: ['GU:32']; same T* for all 96; not an Euler or Lagrange orbit: 13, the same orbit (T*, |L*| to 1e-6) on both machines for all of them; Euler or Lagrange orbit: 83, the same member for 3 (|L*| differs by up to 0.12); for the 16 states with the same orbit: distance to the returned initial condition differs by up to 2.58 points (by 0.1 point or more for 4), distance to the orbit by at most 6.9e-05 points
+network states whose kept orbit is a shooting solution: 187; distance to the returned initial condition / distance to the orbit: median 2.41, largest 48.2; ensembles: the nearest accepted orbit is not the accepted solution with the smallest solver distance for 196 of 285 states with a shooting solution
+catalogue (2215 entries; nearest entry within 1e-06 in T* and |L*|), orbits kept in all runs that are not Euler or Lagrange orbits: 631 match an entry (23 entries: A1, A11, A2, A3, A4, A5, A6, A7, A8, A9, Ovals with flourishes, R1, R2, R3, S122, S4, SN.13, SN.21, SN.6, SN.9, V.1.A, V.1.B, two-ovals), largest difference 5.1e-11; 239 match none, smallest difference 3.0e-04 (randclean:25, run 1e-4, nearest entry t0(2,66)); in the run with 0.01: 1.9e-03
+attempts of the 300 ensemble states: 45300; accepted 6883; not accepted 38417: T_low 51%, collision 35%, not_converged 9%, far 4%, T_high 2%; centre of mass of the accepted solutions displaced by a median of 0.5% of the norm of the solution (90th percentile 7%, largest 94%)
+limits test (ensembles): {'states': 39, 'not_closed': 11, 'not_closed_closed_without_rules': 11, 'not_closed_lo': 9.06, 'not_closed_hi': 42.125, 'others': 28, 'others_nearer_without_rules': 14, 'new_within_10': 5, 'new_within_10_labels': ['GU:32', 'GN:16', 'GN:27', 'GN:29', 'BHH:33'], 'reasons_of_the_protocol': {'collision': 22, 'T_low': 3}}
+shape check: {'groups': 22, 'orbits': 187, 'within_max': 0.0024266900368763414, 'between_min': 0.12892312878623896, 'between_min_pair': ['7.3105|0.6271', '7.3116|0.7551'], 'between_second': 0.16219772862195972}
+====================================================================================================
+6b. ROBUSTNESS OF THE BASELINE
+no solver, admitted Euler or Lagrange projection within 10%: GU 83 (Euler 13, Lagrange 70), GN 80 (Euler 14, Lagrange 66), BH 68 (Euler 33, Lagrange 35), Bq 0 (Euler 0, Lagrange 0), Bc 1 (Euler 0, Lagrange 1); network states 231 of 300 (Euler 60, Lagrange 171); random states 1 of 200; all 2000 control states: Euler projection within 10% for 1; the 1400 control states that are not perturbed Lagrange orbits: Lagrange projection within 10% for 1
+   per control set (Euler, Lagrange, either): Bq (0, 0, 0); Bc (0, 1, 1); LLa (0, 100, 100); LLb (0, 100, 100); LLc (0, 100, 100); LLd (0, 16, 16); LLe (0, 3, 3); LLf (0, 0, 0); BBa (0, 0, 0); BBb (0, 0, 0); BBc (0, 0, 0); BBd (0, 0, 0); BBe (0, 0, 0); BBf (0, 0, 0); FFa (0, 0, 0); FFb (0, 0, 0); FFc (0, 0, 0); FFd (0, 0, 0); FFe (0, 0, 0); FFf (1, 0, 1)
+B': 100 of 1162 bound draws satisfy its condition (1163 draws); the condition holds for 87, 83, 95 of the 100 network states (265 of 300) and for 7 of the 100 states of B
+collision limit 1e-4, A_GU (16 states run): shooting closes 96 -> 99; orbit kept within 10%: 86 -> 86
+collision limit 1e-4, A_GN (20 states run): shooting closes 92 -> 99; orbit kept within 10%: 81 -> 82
+collision limit 1e-4, A_BHH (29 states run): shooting closes 97 -> 98; orbit kept within 10%: 94 -> 95
+collision limit 1e-4, B (100 states run): shooting closes 10 -> 38; orbit kept within 10%: 1 -> 4; within 5%: 0 -> 1
+collision limit 1e-4, B_clean (100 states run): shooting closes 56 -> 81; orbit kept within 10%: 19 -> 28; within 5%: 4 -> 7
+Fisher (<10%) network vs random with the limit 1e-4: largest p 9.996e-15; random states with an orbit within 10%, over the two sets and the two limits: 1 to 28 of 100
+collision limit 1e-4, GU: of the 9 BHH-like shooting solutions, 4 are replaced by a nearer orbit of another family (4 unmatched): GU:7 21.6% -> other unmatched 20.5%, GU:15 12.2% -> other unmatched 12.0%, GU:24 8.2% -> other unmatched 2.8%, GU:70 11.2% -> other unmatched 10.0%
+collision limit 1e-4, GN: of the 10 BHH-like shooting solutions, 0 are replaced by a nearer orbit of another family (0 unmatched): 
+orbit within 10% with the distance to the initial condition returned by the solver (closed-form orbits as in the paper): GU 84, GN 80, BH 92, Bq 1, Bc 8; shooting alone: GU 83, GN 73, BH 81, Bq 1, Bc 7; continuous symmetries only: GU 86, GN 81, BH 93, Bq 1, Bc 18
+last bit, A_GU: orbit kept within 10%: 86 and 86; within 5%: 81 and 81; shooting alone (closed, <5%, <10%): (96, 80, 85) and (96, 80, 85)
+last bit, A_GN: orbit kept within 10%: 81 and 81; within 5%: 77 and 77; shooting alone (closed, <5%, <10%): (92, 73, 80) and (93, 73, 78)
+last bit, A_BHH: orbit kept within 10%: 94 and 94; within 5%: 60 and 58; shooting alone (closed, <5%, <10%): (97, 47, 92) and (97, 46, 93)
+last bit: 45300 attempts, accepted in both runs 5400, in one only 3006 (6.6%); the orbit kept differs for 5 of 300 states; counts of the shooting solver alone change by at most 2; orbit kept within 5% by at most 2
+most frequent BHH-like shooting solution of B': A1 (9 states; next 4); it is the orbit kept for 0 of the 300 network states and the shooting solution of 1
+perturbed Lagrange orbit, BHH-like shooting solutions within 10% per level: [0, 0, 0, 0, 0, 1]
+identified A7: catalogue T*=7.3274231262 |L*|=0.7837832239; largest difference of the 13 orbits kept 3.4e-12
+identified A6: catalogue T*=9.6511903984 |L*|=0.9414616926; largest difference of the 10 orbits kept 3.6e-12
+identified S4: catalogue T*=9.6584031834 |L*|=1.0418066935; largest difference of the 3 orbits kept 6.5e-12
+identified A5: catalogue T*=11.8171935082 |L*|=1.0742058825; largest difference of the 14 orbits kept 1.6e-12
+identified A9: catalogue T*=17.0290632520 |L*|=0.8644634018; largest difference of the 1 orbits kept 1.3e-11
+GN seed 66 figure-eight (statistics.csv ic_refined, centred): T=1.518234462, E=-3.332853, closure at 1e-13/1e-15: 4.2e-09
+====================================================================================================
+8. TABLES IN THE LAYOUT OF THE SUBMISSION (family 'BHH-like' = orbit matched to a Broucke-family entry of the catalogue)
+GU: mean refine (%) Lagrange 1.74, Euler 4.35, BHH-like 12.39, other 12.27; BHH-like T*: 7.327 (A7, 3),\; 9.651 (A6, 2),\; 9.658 (S4, 1),\; 11.817 (A5, 3); other T*: 9.352,\; 9.686,\; 9.918
+GN: mean refine (%) Lagrange 1.88, Euler 5.12, BHH-like 14.35, other 7.59; BHH-like T*: 7.327 (A7, 7),\; 9.651 (A6, 1),\; 9.658 (S4, 2); other T*: 10.073
+BH: mean refine (%) Lagrange 6.60, Euler 1.94, BHH-like 4.78, other 3.85; BHH-like T*: 7.327 (A7, 3),\; 9.651 (A6, 7),\; 11.817 (A5, 11),\; 17.029 (A9, 1); other T*: 9.352,\; 14.652 (3),\; 18.220 (10)
+Lagrange/Euler orbits of the three ensembles: |T* - exact| <= 9.8e-15; equilateral measure <= 2.5e-13; collinearity measure <= 0.0e+00; all other kept orbits: equilateral >= 0.49, collinearity >= 0.05
+chi2 GU vs GN (order BHH-like, Euler, Lagrange, other): [[9, 14, 72, 5], [10, 14, 68, 8]] standardized residuals max 0.588 in ``other''; |r| Lagrange 0.24, BHH-like 0.16, other 0.59
+chi2 GU vs BH (order BHH-like, Euler, Lagrange, other): [[9, 14, 72, 5], [22, 34, 28, 16]] standardized residuals max 3.111 in Lagrange; |r| Lagrange 3.11, BHH-like 1.65, other 1.70
+====================================================================================================
+9. WORDING CHECKS: 62 of 62 hold

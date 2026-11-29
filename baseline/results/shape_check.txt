@@ -1,0 +1,30 @@
+group 10.0732|2.2825   id unmatched  n=  1  max distance to the group's first member: nan
+group 11.7808|2.3621   id R2         n=  1  max distance to the group's first member: nan
+group 11.8172|1.0742   id A5         n= 39  max distance to the group's first member: 6.8e-04
+group 11.8309|1.1166   id SN.9       n=  1  max distance to the group's first member: nan
+group 12.0689|2.1796   id unmatched  n=  1  max distance to the group's first member: nan
+group 12.0974|2.1462   id unmatched  n=  3  max distance to the group's first member: 2.4e-03
+group 12.1288|2.0728   id unmatched  n=  1  max distance to the group's first member: nan
+group 13.8865|1.1847   id A4         n=  4  max distance to the group's first member: 6.0e-04
+group 14.6522|0.7803   id unmatched  n=  8  max distance to the group's first member: 8.7e-04
+group 17.0291|0.8645   id A9         n=  7  max distance to the group's first member: 8.3e-04
+group 18.2201|2.1198   id unmatched  n= 17  max distance to the group's first member: 1.8e-03
+group 4.9598|1.0150    id A1         n=  1  max distance to the group's first member: nan
+group 7.3105|0.6271    id SN.6       n=  2  max distance to the group's first member: 9.3e-04
+group 7.3116|0.7551    id unmatched  n=  1  max distance to the group's first member: nan
+group 7.3274|0.7838    id A7         n= 43  max distance to the group's first member: 5.5e-04
+group 9.2377|0.0000    id V.1.B      n=  3  max distance to the group's first member: 7.7e-04
+group 9.2673|1.9440    id R1         n=  2  max distance to the group's first member: 4.7e-05
+group 9.3518|1.9583    id unmatched  n=  6  max distance to the group's first member: 3.2e-04
+group 9.6512|0.9415    id A6         n= 32  max distance to the group's first member: 9.9e-04
+group 9.6584|1.0418    id S4         n=  8  max distance to the group's first member: 9.6e-04
+group 9.6859|0.6473    id unmatched  n=  2  max distance to the group's first member: 2.0e-04
+group 9.9178|2.2773    id unmatched  n=  4  max distance to the group's first member: 4.4e-04
+
+groups: 22; orbits: 187; largest within-group distance: 2.4e-03
+five closest pairs of distinct groups:
+   0.129  7.3105|0.6271  7.3116|0.7551
+   0.162  11.7808|2.3621  11.8172|1.0742
+   0.232  17.0291|0.8645  9.6512|0.9415
+   0.271  17.0291|0.8645  7.3274|0.7838
+   0.338  9.2377|0.0000  9.6512|0.9415

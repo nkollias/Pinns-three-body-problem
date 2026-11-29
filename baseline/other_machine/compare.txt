@@ -1,0 +1,21 @@
+                          | accepted solution on |  accepted: same  ||    orbit kept by the rule     |   within 10%   |   within 5%   
+set                states |   both  here  there |  periods  orbits ||   same  differs  undetermined |   here   there |   here   there
+A_BHH                 100 |     97     0      0 |        4      43 ||     97        3             0 |     94      94 |     60      58   exact
+   A_GN: only 99 of the 100 states are in the other folder
+A_GN                   99 |     91     0      1 |       10      60 ||     98        1             0 |     80      80 |     76      76   exact
+A_GU                  100 |     96     0      1 |        4      59 ||     99        1             0 |     86      86 |     81      81   exact
+ALL 3 SETS            299 |    284     0      2 |       18     162 ||    294        5             0 |    260     260 |    217     215
+
+299 states. The rule keeps an orbit at the same distance on both machines (or none on both) for 294; a different result for 5 (the same orbit at another distance for 0 of them); undetermined for 0.
+Largest difference of distance among the states counted as same: 0.0000 percentage points.
+Attempts: 45149. Accepted on both 5451, here only 1400, there only 1439: 2839 attempts (6.3%) end differently.
+Closed-form distances (Euler and Lagrange projections) on the two machines agree to 2.2e-14 points.
+Families of the kept orbits (Lagrange / Euler / BHH-like / figure-eight / other / not closed):
+   A_BHH          here   28 /  34 /  22 /   0 /  14 /   2
+                  there  29 /  34 /  22 /   0 /  13 /   2
+   A_GN           here   67 /  14 /  10 /   0 /   1 /   7
+                  there  67 /  13 /  10 /   0 /   2 /   7
+   A_GU           here   72 /  14 /   9 /   0 /   3 /   2
+                  there  72 /  14 /  10 /   0 /   3 /   1
+Rows with an accepted solution whose every value equals this folder's (run time aside): 0 of 284.
+Details: other_machine/compare.csv (one row per state), other_machine/compare.json

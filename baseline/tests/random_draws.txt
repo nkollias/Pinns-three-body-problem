@@ -1,0 +1,12 @@
+1. The draws (seed 2026)
+scale from 300 set-A states: R = 0.4582, V = 1.9001
+   B_random        100 draws, 100 bound (E < 0), 0 unbound; kept 100; the stored file is reproduced exactly: True
+scale from 300 set-A states: R = 0.4582, V = 1.9001
+   B_random_clean  1163 draws, 1162 bound (E < 0), 1 unbound; kept 100; the stored file is reproduced exactly: True
+2. The condition of B' (no two bodies closer than 0.01 at t = 0 nor up to t = 3.5) on the other states
+   A_GU      87 of 100 states satisfy it
+   A_GN      83 of 100 states satisfy it
+   A_BHH     95 of 100 states satisfy it
+   B_random  7 of 100 states satisfy it
+   network states: 265 of 300
+-> results/random_draws.json

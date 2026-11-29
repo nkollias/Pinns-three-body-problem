@@ -1,0 +1,25 @@
+
+States within 10% (100 per set)
+          |         shooting solution alone         | with the closed-form Euler / Lagrange orbits
+set       |       raw   centred continuous       all |        raw    centred continuous        all
+A_GU      |        83        83        85        85 |         84         84         86         86
+A_GN      |        73        73        79        80 |         80         80         81         81
+A_BHH     |        81        82        91        92 |         92         92         93         94
+B         |         1         1         1         1 |          1          1          1          1
+B_clean   |         7         8        17        18 |          8          9         18         19
+
+States within 5% (100 per set)
+          |         shooting solution alone         | with the closed-form Euler / Lagrange orbits
+set       |       raw   centred continuous       all |        raw    centred continuous        all
+A_GU      |        80        80        80        80 |         81         81         81         81
+A_GN      |        73        73        73        73 |         77         77         77         77
+A_BHH     |        34        36        43        47 |         49         50         56         60
+B         |         0         0         0         0 |          0          0          0          0
+B_clean   |         0         0         3         4 |          0          0          3          4
+
+Median ratio raw / all (states with a shooting solution), and displacement of the centre of mass of the returned solution (fraction of |z0|)
+A_GU      raw/all median 1.44   continuous/all median 1.00   centre of mass displaced by more than 1% of |z0|: 11 of 96 (median 0.31%, largest 4.3%)
+A_GN      raw/all median 1.60   continuous/all median 1.00   centre of mass displaced by more than 1% of |z0|: 7 of 92 (median 0.14%, largest 2.6%)
+A_BHH     raw/all median 1.12   continuous/all median 1.00   centre of mass displaced by more than 1% of |z0|: 8 of 97 (median 0.20%, largest 7.9%)
+B         raw/all median 2.06   continuous/all median 1.03   centre of mass displaced by more than 1% of |z0|: 5 of 10 (median 0.90%, largest 100.8%)
+B_clean   raw/all median 1.81   continuous/all median 1.00   centre of mass displaced by more than 1% of |z0|: 20 of 56 (median 0.30%, largest 107.4%)

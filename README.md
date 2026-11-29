@@ -26,9 +26,14 @@ The repository contains implementations and experiments covering:
 * seed-ensemble experiments;
 * topological characterization of periodic orbits.
 
+## Repository structure and reproducibility
+
+A detailed map of the repository is provided in [README_repository_map.md](README_repository_map.md). It links the experimental folders to the corresponding sections, tables, and figures of the revised manuscript, and identifies the files used to reproduce the reported results.
+
+For instructions on reproducing the numerical results and generating the tables and figures of Section 4, see [baseline/README.txt](baseline/README.txt).
+
 ## Attribution
 
 The PINN implementations and experimental code in this repository were written by the author. DeepXDE is used as an external scientific machine-learning framework and is acknowledged and cited above.
 
 The topological characterization code uses published orbit-classification information from the relevant literature, which is cited in the corresponding source files.
-

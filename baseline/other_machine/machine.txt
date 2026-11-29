@@ -1,0 +1,9 @@
+platform   Windows-10-10.0.19045-SP0
+machine    AMD64
+processor  Intel64 Family 6 Model 158 Stepping 9, GenuineIntel
+cpu count  8
+python     3.11.18
+numpy      1.26.4
+scipy      1.14.1
+numba      0.60.0
+pandas     2.2.3

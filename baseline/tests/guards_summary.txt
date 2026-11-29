@@ -1,0 +1,42 @@
+  label kept_family  kept_pct  free_pct  free_solver_pct  free_family   free_id protocol_reason_at_that_T_guess  nearer_without_rules  new_within_10pct
+   GU:7     Broucke    21.609    20.542           88.023        other unmatched                       collision                     1                 0
+  GU:15     Broucke    12.205    11.977           22.338        other unmatched                       collision                     1                 0
+   GU:3     Broucke    10.152    10.152           11.773      Broucke        A5                        accepted                     0                 0
+  GU:17    Lagrange    24.235    16.242           31.670        other unmatched                       collision                     1                 0
+  GU:20     Broucke    10.969    10.969           26.641      Broucke        A6                        accepted                     0                 0
+  GU:30    Lagrange    10.660    10.660           40.741     Lagrange  Lagrange                        accepted                     0                 0
+  GU:29  not closed       NaN    11.300           16.884      Broucke        A7                       collision                     1                 0
+  GU:51     Broucke    16.792    16.792           17.568      Broucke        A7                        accepted                     0                 0
+ GU:100       other    10.911    10.911           21.734        other unmatched                        accepted                     0                 0
+  GU:23       other    17.181    17.181           40.171        other unmatched                        accepted                     0                 0
+  GU:99       Euler    43.104    22.734           46.988        other unmatched                       collision                     1                 0
+  GU:70     Broucke    11.199    10.003           14.337        other unmatched                       collision                     1                 0
+  GU:27     Broucke    12.804    12.804           17.277      Broucke        A7                           T_low                     0                 0
+  GU:32  not closed       NaN     9.060           12.024      Broucke        A7                           T_low                     1                 1
+  GN:16    Lagrange    27.728     9.802           33.593        other unmatched                       collision                     1                 1
+  GN:14     Broucke    11.808    11.808           15.845      Broucke        A7                        accepted                     0                 0
+  GN:19     Broucke    18.052    14.769           74.140        other unmatched                       collision                     1                 0
+  GN:27     Broucke    10.373     9.438           36.237        other unmatched                       collision                     1                 1
+  GN:28  not closed       NaN    15.087           88.085        other unmatched                       collision                     1                 0
+  GN:33     Broucke    12.922    12.922           17.141      Broucke        A7                       collision                     0                 0
+  GN:54     Broucke    16.232    16.232           44.286      Broucke        A7                        accepted                     0                 0
+  GN:36     Broucke    16.620    12.631           67.642        other unmatched                       collision                     1                 0
+  GN:60     Broucke    10.848    10.848           18.388      Broucke        A7                           T_low                     0                 0
+  GN:77    Lagrange    15.200    15.201           15.269     Lagrange  Lagrange                       collision                     0                 0
+  GN:29  not closed       NaN     9.577          125.912      Broucke        A7                       collision                     1                 1
+  GN:80     Broucke    22.848    22.848           31.474      Broucke        A7                           T_low                     0                 0
+  GN:66     Broucke    14.949    10.404           50.057      Broucke        A7                       collision                     1                 0
+  GN:44       Euler    34.674    19.547           30.122        other      SN.6                           T_low                     1                 0
+  GN:40  not closed       NaN    27.116          112.830      Broucke        A1                       collision                     1                 0
+  GN:62  not closed       NaN    27.460           97.504      Broucke        A1                       collision                     1                 0
+  GN:47  not closed       NaN    14.288           70.193 figure-eight     V.1.B                       collision                     1                 0
+  GN:93  not closed       NaN    12.467           38.553        other unmatched                       collision                     1                 0
+  GN:78  not closed       NaN    27.389           85.990      Broucke        A1                       collision                     1                 0
+  BHH:2  not closed       NaN    42.125           52.835 figure-eight     V.1.B                       collision                     1                 0
+ BHH:33    Lagrange    12.573     8.639           31.058        other unmatched                       collision                     1                 1
+ BHH:45       other    14.933    14.933           15.744        other unmatched                        accepted                     0                 0
+ BHH:88    Lagrange    17.734    10.419           14.653      Broucke        R1                       collision                     1                 0
+ BHH:99       Euler    30.552    21.587           86.667        other unmatched                           T_low                     1                 0
+BHH:100  not closed       NaN    21.872          180.914        other unmatched                       collision                     1                 0
+{'states': 39, 'not_closed': 11, 'not_closed_closed_without_rules': 11, 'not_closed_lo': 9.06, 'not_closed_hi': 42.125, 'others': 28, 'others_nearer_without_rules': 14, 'new_within_10': 5, 'new_within_10_labels': ['GU:32', 'GN:16', 'GN:27', 'GN:29', 'BHH:33'], 'reasons_of_the_protocol': {'collision': 22, 'T_low': 3}}
+tested but not needed (the protocol keeps an orbit within 10%): ['BHH:37']

@@ -1,0 +1,50 @@
+versions: deepxde 1.15.0 | tensorflow 2.21.0 | keras 3.15.1 | numpy 2.5.5
+Set the default float type to float64
+Compiling model...
+'compile' took 0.000377 s
+
+
+GlorotUniform seed 74: kernel shapes [(1, 64), (64, 64), (64, 64), (64, 6)]
+   sum  here 5.808169219804358   notebook 5.808169219804356   difference 1.8e-15
+   norm here 11.850294578149995   notebook 11.850294578149995   difference 0.0e+00
+   the two 64x64 kernels are identical: True   (largest difference 0.0e+00)
+   residual points data.train_x_all: (76, 1); first 12 (boundary): 6 at t = 0, 6 at t = 1; other 64 in (0.007812, 0.984375), all distinct: True
+   data.train_x (256, 1) = 180 observation rows + 76 residual points; num_bcs [30, 30, 30, 30, 30, 30]
+Compiling model...
+'compile' took 0.000418 s
+
+
+GlorotNormal seed 15: kernel shapes [(1, 64), (64, 64), (64, 64), (64, 6)]
+   sum  here 15.096844843229416   notebook 15.09684484322941   difference 5.3e-15
+   norm here 12.032418217136808   notebook 12.032418217136808   difference 0.0e+00
+   the two 64x64 kernels are identical: True   (largest difference 0.0e+00)
+   residual points data.train_x_all: (76, 1); first 12 (boundary): 6 at t = 0, 6 at t = 1; other 64 in (0.007812, 0.984375), all distinct: True
+   data.train_x (256, 1) = 180 observation rows + 76 residual points; num_bcs [30, 30, 30, 30, 30, 30]
+   residual points equal to those of the first case: True
+Compiling model...
+'compile' took 0.000361 s
+
+
+GlorotUniform seed 3: kernel shapes [(1, 64), (64, 64), (64, 64), (64, 6)]
+   sum  here -1.5630562614768464   notebook -1.5630562614768446   difference 1.8e-15
+   norm here 12.037845149791734   notebook 12.037845149791734   difference 0.0e+00
+   the two 64x64 kernels are identical: True   (largest difference 0.0e+00)
+   residual points data.train_x_all: (76, 1); first 12 (boundary): 6 at t = 0, 6 at t = 1; other 64 in (0.007812, 0.984375), all distinct: True
+   data.train_x (256, 1) = 180 observation rows + 76 residual points; num_bcs [30, 30, 30, 30, 30, 30]
+   residual points equal to those of the first case: True
+Compiling model...
+'compile' took 0.000333 s
+
+network seed   1: residual points equal to the first case: True
+Compiling model...
+'compile' took 0.000353 s
+
+network seed   2: residual points equal to the first case: True
+Compiling model...
+'compile' took 0.000373 s
+
+network seed  50: residual points equal to the first case: True
+Compiling model...
+'compile' took 0.000709 s
+
+network seed 100: residual points equal to the first case: True

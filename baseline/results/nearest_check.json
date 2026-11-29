@@ -1,0 +1,47 @@
+{
+ "A_GU": {
+  "states": 96,
+  "distinct_solutions": 2670,
+  "largest_difference": 6.092384929878847e-11,
+  "other_solution": 1,
+  "changes_5pct": 0,
+  "changes_10pct": 0,
+  "larger_with_fine": 0
+ },
+ "A_BHH": {
+  "states": 97,
+  "distinct_solutions": 1900,
+  "largest_difference": 9.142062940004081e-10,
+  "other_solution": 0,
+  "changes_5pct": 0,
+  "changes_10pct": 0,
+  "larger_with_fine": 0
+ },
+ "B": {
+  "states": 10,
+  "distinct_solutions": 50,
+  "largest_difference": 4.9647883026970874e-11,
+  "other_solution": 0,
+  "changes_5pct": 0,
+  "changes_10pct": 0,
+  "larger_with_fine": 0
+ },
+ "B_clean": {
+  "states": 56,
+  "distinct_solutions": 408,
+  "largest_difference": 1.7380218167439843e-09,
+  "other_solution": 1,
+  "changes_5pct": 0,
+  "changes_10pct": 0,
+  "larger_with_fine": 1
+ },
+ "A_GN": {
+  "states": 92,
+  "distinct_solutions": 2313,
+  "largest_difference": 6.298629673384681e-11,
+  "other_solution": 0,
+  "changes_5pct": 0,
+  "changes_10pct": 0,
+  "larger_with_fine": 0
+ }
+}

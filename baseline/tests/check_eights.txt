@@ -1,0 +1,18 @@
+1. Published initial conditions (Suvakov, arXiv:1312.7002, Table 1), re-converged at 1e-13/1e-15
+  M8, Moore's figure-eight (moved by 1e-05)      T* = 9.237681251   L* = -6e-16   closure 1e-13   choreography defect 8.2e-12   smallest separation at E = -1: 0.88881
+  S8, Simo's figure-eight (moved by 5e-05)       T* = 9.237682751   L* = -7e-15   closure 1e-13   choreography defect 4.2e-02   smallest separation at E = -1: 0.85047
+2. The figure-eight of the notebooks of the repository (textbook initial conditions as printed, not re-converged)
+  x1 = 0.97000436, ..., T = 6.32591398           T* = 9.237681205   L* = +0e+00   closure 8e-08   choreography defect 1.6e-08   smallest separation at E = -1: 0.88881
+3. The refined orbit of seed 66 (GN ensemble) of the submission
+  statistics.csv, family IA_1, T_star 9.2376827  T* = 9.237682750   L* = +5e-12   closure 4e-09   choreography defect 2.0e-02   smallest separation at E = -1: 0.85047
+4. Distance between the two orbits (relative to the state, 36 points along the first orbit)
+  from Moore's figure-eight to Simo's            0.67% to 1.05%
+  from Simo's figure-eight to Moore's            0.68% to 1.93%
+5. Orbits of family "figure-eight" in results/orbits_<set>.csv, split by T* (step 1); the identifiers V.1.A, V.1.B of the catalogue agree for all
+  set               kept  Moore  Simo   | shooting solution  Moore  Simo
+  B_clean              2      0     2   |                 2      0     2
+  C_fig8_0.02         57     12    45   |                57     12    45
+  C_fig8_0.05         15      0    15   |                15      0    15
+  C_fig8_0.10          5      1     4   |                 5      1     4
+  C_fig8_0.20          1      0     1   |                 1      0     1
+  sweep_GN             3      0     3   |                 3      0     3

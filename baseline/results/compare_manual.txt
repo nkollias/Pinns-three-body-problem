@@ -1,0 +1,8 @@
+GU: equal: 12, manual: 1, protocol: 85, protocol keeps no orbit: 2
+     seed 99: manual other 24.05%  |  protocol Euler 43.1%
+GN: equal: 17, manual: 2, protocol: 74, protocol keeps no orbit: 7
+     seed 16: manual BHH-like 21.46%  |  protocol Lagrange 27.73%
+     seed 44: manual other 23.69%  |  protocol Euler 34.67%
+BHH: equal: 28, manual: 1, manual orbit not within the rules: 1, protocol: 68, protocol keeps no orbit: 2
+     seed 99: manual other 21.59%  |  protocol Euler 30.55%
+all three ensembles: equal: 57, manual: 4, manual orbit not within the rules: 1, protocol: 227, protocol keeps no orbit: 11
