@@ -493,7 +493,10 @@ log(f"no solver, admitted Euler or Lagrange projection within 10%: " + ", ".join
 log("   per control set (Euler, Lagrange, either): " + "; ".join(f"{k} {PT[k]}" for k in ctrl))
 # (b) the condition that defines B' (random_draws.py)
 rd = json.load(open(os.path.join(RES, "random_draws.json")))
-for n_, h_ in rd["sha256"].items(): assert hashlib.sha256(open(spath(n_), "rb").read()).hexdigest() == h_, f"results/random_draws.json was computed from another states/{n_}.csv: run random_draws.py"
+# the checksum is that of the file with CRLF line endings (those written by Python's csv module), whatever the line endings of
+# the copy read here: git may store or check out the same file with LF
+crlf_ = lambda b_: b_.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+for n_, h_ in rd["sha256"].items(): assert hashlib.sha256(crlf_(open(spath(n_), "rb").read())).hexdigest() == h_, f"results/random_draws.json was computed from another states/{n_}.csv: run random_draws.py"
 assert rd["B_random"]["reproduced"] and rd["B_random_clean"]["reproduced"] and rd["B_random_clean"]["states"] == 100 and rd["B_random"]["states"] == 100
 M("BcBoundDraws", rd["B_random_clean"]["bound"]); M("BcDraws", rd["B_random_clean"]["draws"]); M("NetRegular", rd["network_states_satisfy"]); M("BqRegular", rd["condition"]["B_random"]["satisfy"])
 for k, n_ in ENSK: M(k + "Regular", rd["condition"][n_]["satisfy"])

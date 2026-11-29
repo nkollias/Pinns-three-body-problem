@@ -98,7 +98,7 @@ for p in sorted(glob.glob(os.path.join(REPO, "07-Periodic-orbit-discovery", "01-
 check("fifteen further figure-eight-data runs are released, with their seeds and budgets", len(rows) == 15)
 
 print(); print("=" * 100); print("4. Ensembles: versions, seeds, additional training (notes and code of the three ensemble notebooks)"); print("=" * 100)
-for p in sorted(glob.glob(os.path.join(REPO, "08-Seed_ensemble_experiments", "0*", "*.ipynb"))):
+for p in sorted(glob.glob(os.path.join(REPO, "08-Seed_ensemble_experiments", "0[123]-*", "*.ipynb"))):   # the three ensembles; folder 04 holds the epoch sweeps
     m = json.load(open(p, encoding="utf-8")); print("  ", os.path.relpath(p, REPO))
     pip = "\n".join(text(c) for c in m["cells"][:5]); v = sorted(set(re.findall(r"Downloading ((?:deepxde|tensorflow|tf_keras)-[0-9.]+)", pip)))
     if v: print("      installed in the notebook:", ", ".join(v))

@@ -8,7 +8,8 @@ Set B' : the same rule with one more condition: the state's own trajectory has n
 2. The condition of B' is applied, with the same function, to the 300 network states of the three ensembles and to
    the states of B.
 Output: results/random_draws.json (read by make_paper_numbers.py; it records the checksums of the state files it was
-computed from) and the lines printed here (tests/random_draws.txt of the package).
+computed from, which do not depend on the line endings of the files) and the lines printed here (tests/random_draws.txt
+of the package).
 Usage (inside the baseline folder):  python3 random_draws.py          a few minutes (1,562 integrations at 1e-12/1e-14)
 """
 import os, sys, csv, json, hashlib
@@ -36,6 +37,9 @@ if __name__ == "__main__":
         print(f"   {n:9s} {len(ok)} of {len(S)} states satisfy it", flush=True)
     out["network_states_satisfy"] = sum(out["condition"][n]["satisfy"] for n in ENS)
     print(f"   network states: {out['network_states_satisfy']} of {sum(out['condition'][n]['states'] for n in ENS)}")
-    out["sha256"] = {n: hashlib.sha256(open(ST(n), "rb").read()).hexdigest() for n in ENS + ("B_random", "B_random_clean")}
+    # checksum of each file with CRLF line endings (those written by Python's csv module), whatever the line endings of the
+    # copy read here: git may store or check out the same file with LF
+    crlf = lambda b: b.replace(b"\r\n", b"\n").replace(b"\n", b"\r\n")
+    out["sha256"] = {n: hashlib.sha256(crlf(open(ST(n), "rb").read())).hexdigest() for n in ENS + ("B_random", "B_random_clean")}
     json.dump(out, open(os.path.join(HERE, "results", "random_draws.json"), "w"), indent=1)
     print("-> results/random_draws.json")
