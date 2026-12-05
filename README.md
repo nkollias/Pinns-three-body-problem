@@ -4,6 +4,15 @@ Physics-informed neural networks for the three-body problem.
 
 This repository contains the code used for the numerical experiments on physics-informed neural networks (PINNs) applied to the three-body problem.
 
+## Paper
+
+This repository accompanies the paper
+
+N. Kollias and N. M. Matzakos, "Physics-Informed Neural Networks for Recovering Periodic Orbits in the Gravitational Three-Body Problem".
+Preprint (first version, under the title "... for Discovering Periodic Orbits ..."): https://arxiv.org/abs/2607.23501
+
+If you use this code or data, please cite the paper. The version of the repository used for the paper is release v1.0, archived at https://doi.org/10.5281/zenodo.24649638.
+
 ## Framework
 
 The PINN implementations in this repository are developed using [DeepXDE](https://github.com/lululxvi/deepxde), a library for scientific machine learning and physics-informed learning.
